@@ -21,4 +21,5 @@ import LeanSpatialStatistics.Randomization.Basic
 import LeanSpatialStatistics.PointProcess.Basic
 import LeanSpatialStatistics.SpatialRegression.SAR
 import LeanSpatialStatistics.RandomField.SpaceTime
+import LeanSpatialStatistics.RandomField.Block
 import LeanSpatialStatistics.Kriging.Universal

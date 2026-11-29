@@ -48,7 +48,7 @@ reused rather than redefined.
 | PSD ≠ PD | `constKernel_isPSDKernel`, `constKernel_not_strictPD` | Counterexample |
 | White noise PSD (repeated locations included) | `whiteNoise_isPSDKernel` | Complete |
 | Independent / uncorrelated noise: `K + τ² I`, positive definite for `τ² > 0` | `covMatrix_noisy`, `cov_eq_zero_of_indep`, `posDef_add_nugget` | Complete |
-| Existence of a field with a given PSD kernel (Kolmogorov, Gaussian process) | — | Not Started |
+| Existence of a field with a given PSD kernel (Kolmogorov, Gaussian process) | `isPSDKernel_iff_exists_field`, `kernelFamily`, `isProjectiveMeasureFamily_kernelFamily` | Partial: every finite family of locations (Complete); the extension to one field on all of `S` is Blocked (see §4) |
 | Semivariogram: nonnegative, symmetric, zero diagonal | `semivariogram_nonneg`, `semivariogram_comm`, `semivariogram_self` | Complete |
 | `γ = E[(Z(s) − Z(t))²]/2` for mean-zero increments | `semivariogram_eq_half_mean_sq` | Complete |
 | `γ(s,t) = (C(s,s)+C(t,t))/2 − C(s,t)`; `γ(h) = C(0) − C(h)` | `semivariogram_eq_covFn`, `semivariogram_stationary` | Complete |
@@ -136,7 +136,7 @@ reused rather than redefined.
 | Totals preserved; grand mean = size-weighted mean of zone means | `sum_zoneTotal`, `weighted_zoneMean` | Complete |
 | MAUP: variance and slope depend on the zoning | `maup_variance`, `maup_slope` | Counterexample |
 | Ecological fallacy | `ecological_fallacy` | Counterexample |
-| Block averages of a random field (change of support) | — | Not Started |
+| Block averages of a random field on finite blocks (change of support) | `blockCov`, `IsPSDKernel.block`, `variance_blockAvg`, `blockCov_self_le`, `blockCov_whiteNoise_self` | Partial: finite blocks Complete (block covariance is PSD, equals the block-average variance, at most the mean point variance; white noise averages to `σ²/|A|`); continuous blocks (integrals over regions) Not Started |
 
 ## 7. Point processes, spatial regression
 

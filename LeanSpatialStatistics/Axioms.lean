@@ -848,3 +848,27 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.universalKriging_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.universalKriging_unique
+
+/-- info: 'SpatialStatistics.IsPSDKernel.quadForm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.quadForm_nonneg
+
+/-- info: 'SpatialStatistics.IsPSDKernel.le_avg_diag' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.le_avg_diag
+
+/-- info: 'SpatialStatistics.IsPSDKernel.block' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.block
+
+/-- info: 'SpatialStatistics.variance_blockAvg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.variance_blockAvg
+
+/-- info: 'SpatialStatistics.blockCov_self_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.blockCov_self_le
+
+/-- info: 'SpatialStatistics.blockCov_whiteNoise_self' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.blockCov_whiteNoise_self
