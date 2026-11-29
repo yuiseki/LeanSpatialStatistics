@@ -996,3 +996,35 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.isKolmogorovProcess_gaussianKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.isKolmogorovProcess_gaussianKernel
+
+/-- info: 'SpatialStatistics.Randomization.gaussianReal_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.gaussianReal_unbounded
+
+/-- info: 'SpatialStatistics.Randomization.cond_ae_mem' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.cond_ae_mem
+
+/-- info: 'SpatialStatistics.Randomization.cond_ne_self' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.cond_ne_self
+
+/-- info: 'SpatialStatistics.Randomization.rejection_all_fail' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.rejection_all_fail
+
+/-- info: 'SpatialStatistics.Randomization.tendsto_rejection_all_fail' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.tendsto_rejection_all_fail
+
+/-- info: 'SpatialStatistics.Randomization.clamp_atom' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.clamp_atom
+
+/-- info: 'SpatialStatistics.Randomization.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.union_bound
+
+/-- info: 'SpatialStatistics.Randomization.all_hold_ge' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.all_hold_ge

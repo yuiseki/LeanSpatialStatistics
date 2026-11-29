@@ -158,6 +158,7 @@ reused rather than redefined.
 | Support of generated laws in general | `Randomization.image_support_subset`, `Randomization.range_subset_support_map` (`Randomization/Diversity.lean`) | Partial: continuous generators map input support into output support; full-support inputs cover the range. Support of a specific Gaussian law not proved |
 | Nonconstant map vs nondegenerate law | `Randomization.Nonconstant`, `Randomization.Nondegenerate`, `Randomization.Nondegenerate.nonconstant`, `Randomization.nonconstant_but_degenerate`, `Randomization.map_ne_dirac`, `Randomization.nondegenerate_iff_map_ne_dirac` | Complete (with counterexample to the converse) |
 | Nondegeneracy from a Gaussian statistic | `Randomization.Nondegenerate.of_comp`, `Randomization.nondegenerate_of_hasGaussianLaw` | Complete |
+| Constrained sampling: Gaussian laws are unbounded; truncation is supported in the constraint set and changes the law; rejection fails `n` times with probability `(1 − μ A)ⁿ`, tending to zero iff `μ A > 0`; clamping creates boundary atoms; union bound for chance constraints | `Randomization.gaussianReal_unbounded`, `Randomization.cond_ae_mem`, `Randomization.cond_ne_self`, `Randomization.rejection_all_fail`, `Randomization.tendsto_rejection_all_fail`, `Randomization.clamp_atom`, `Randomization.union_bound`, `Randomization.all_hold_ge` (`Randomization/Constrained.lean`) | Complete for these statements; Markov transition kernels and sequential generation not formalised |
 
 ## 10. Point patterns (`PointProcess/Basic.lean`)
 
