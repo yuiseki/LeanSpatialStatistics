@@ -704,3 +704,79 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.covariance_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.covariance_kernelFamily
+
+/-- info: 'SpatialStatistics.cnd_form' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cnd_form
+
+/-- info: 'SpatialStatistics.IsPSDKernel.cnd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.cnd
+
+/-- info: 'SpatialStatistics.isCNDKernel_abs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isCNDKernel_abs
+
+/-- info: 'SpatialStatistics.abs_not_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_not_psd
+
+/-- info: 'SpatialStatistics.variogram_le_of_stationary' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.variogram_le_of_stationary
+
+/-- info: 'SpatialStatistics.linear_variogram_not_stationary' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.linear_variogram_not_stationary
+
+/-- info: 'SpatialStatistics.cos_isPSDKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cos_isPSDKernel
+
+/-- info: 'SpatialStatistics.cos_not_distanceDecay' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cos_not_distanceDecay
+
+/-- info: 'SpatialStatistics.whiteNoise_distanceDecay' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.whiteNoise_distanceDecay
+
+/-- info: 'SpatialStatistics.deterministic_field_cov_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.deterministic_field_cov_zero
+
+/-- info: 'SpatialStatistics.Randomization.valid_of_preserves' does not depend on any axioms -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.valid_of_preserves
+
+/-- info: 'SpatialStatistics.Randomization.valid_foldr' does not depend on any axioms -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.valid_foldr
+
+/-- info: 'SpatialStatistics.Randomization.PreservesValidity.comp' does not depend on any axioms -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.PreservesValidity.comp
+
+/-- info: 'SpatialStatistics.Randomization.ae_valid' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.ae_valid
+
+/-- info: 'SpatialStatistics.Randomization.map_invalid_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.map_invalid_eq_zero
+
+/-- info: 'SpatialStatistics.Randomization.ae_valid_random' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.ae_valid_random
+
+/-- info: 'SpatialStatistics.Randomization.valid_but_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.valid_but_degenerate
+
+/-- info: 'SpatialStatistics.Randomization.valid_but_not_covering' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.valid_but_not_covering
+
+/-- info: 'SpatialStatistics.Randomization.nontrivial_example' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.nontrivial_example
