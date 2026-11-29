@@ -428,3 +428,119 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.ok_optimal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.ok_optimal
+
+/-- info: 'SpatialStatistics.idwWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwWeight_pos
+
+/-- info: 'SpatialStatistics.sum_idwLambda' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_idwLambda
+
+/-- info: 'SpatialStatistics.idwLambda_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwLambda_nonneg
+
+/-- info: 'SpatialStatistics.idwOf_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwOf_mem_Icc
+
+/-- info: 'SpatialStatistics.idwOf_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwOf_const
+
+/-- info: 'SpatialStatistics.idwOf_add' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwOf_add
+
+/-- info: 'SpatialStatistics.idwOf_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwOf_smul
+
+/-- info: 'SpatialStatistics.idwOf_scale' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwOf_scale
+
+/-- info: 'SpatialStatistics.abs_idwOf_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_idwOf_sub_le
+
+/-- info: 'SpatialStatistics.idwExt_at' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idwExt_at
+
+/-- info: 'SpatialStatistics.idw_isometry' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idw_isometry
+
+/-- info: 'SpatialStatistics.idw_translate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idw_translate
+
+/-- info: 'SpatialStatistics.idw_dilate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.idw_dilate
+
+/-- info: 'SpatialStatistics.abs_idw_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_idw_sub_le
+
+/-- info: 'SpatialStatistics.exists_nearest' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_nearest
+
+/-- info: 'SpatialStatistics.nearest_isNearest' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.nearest_isNearest
+
+/-- info: 'SpatialStatistics.mem_voronoiCell_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.mem_voronoiCell_iff
+
+/-- info: 'SpatialStatistics.mem_voronoiCell_nearest' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.mem_voronoiCell_nearest
+
+/-- info: 'SpatialStatistics.nnInterp_at' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.nnInterp_at
+
+/-- info: 'SpatialStatistics.abs_nnInterp_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_nnInterp_sub_le
+
+/-- info: 'SpatialStatistics.not_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.not_identifiable
+
+/-- info: 'SpatialStatistics.not_identifiable_continuous' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.not_identifiable_continuous
+
+/-- info: 'SpatialStatistics.lipschitz_bounds' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.lipschitz_bounds
+
+/-- info: 'SpatialStatistics.upperEnv_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.upperEnv_lipschitz
+
+/-- info: 'SpatialStatistics.lowerEnv_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.lowerEnv_lipschitz
+
+/-- info: 'SpatialStatistics.envelopes_at' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.envelopes_at
+
+/-- info: 'SpatialStatistics.exists_lipschitz_extension' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_lipschitz_extension
+
+/-- info: 'SpatialStatistics.envelope_width_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.envelope_width_le
+
+/-- info: 'SpatialStatistics.midpoint_error_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.midpoint_error_le

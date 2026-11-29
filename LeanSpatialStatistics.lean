@@ -8,3 +8,6 @@ import LeanSpatialStatistics.RandomField.Covariance
 import LeanSpatialStatistics.Variogram.Basic
 import LeanSpatialStatistics.Kriging.Basic
 import LeanSpatialStatistics.Kriging.Prediction
+import LeanSpatialStatistics.Interpolation.IDW
+import LeanSpatialStatistics.Interpolation.Nearest
+import LeanSpatialStatistics.Sampling.Identifiability
