@@ -18,6 +18,7 @@ import LeanSpatialStatistics.RandomField.Gaussian
 import LeanSpatialStatistics.Variogram.Models
 import LeanSpatialStatistics.RandomField.Tobler
 import LeanSpatialStatistics.Randomization.Basic
+import LeanSpatialStatistics.Randomization.Diversity
 import LeanSpatialStatistics.PointProcess.Basic
 import LeanSpatialStatistics.PointProcess.Design
 import LeanSpatialStatistics.SpatialRegression.SAR

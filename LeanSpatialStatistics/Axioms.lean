@@ -884,3 +884,35 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.PointProcess.covers_minSep_real' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.PointProcess.covers_minSep_real
+
+/-- info: 'SpatialStatistics.Randomization.Nondegenerate.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.Nondegenerate.nonconstant
+
+/-- info: 'SpatialStatistics.Randomization.nonconstant_but_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.nonconstant_but_degenerate
+
+/-- info: 'SpatialStatistics.Randomization.Nondegenerate.of_comp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.Nondegenerate.of_comp
+
+/-- info: 'SpatialStatistics.Randomization.nondegenerate_of_hasGaussianLaw' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.nondegenerate_of_hasGaussianLaw
+
+/-- info: 'SpatialStatistics.Randomization.map_ne_dirac' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.map_ne_dirac
+
+/-- info: 'SpatialStatistics.Randomization.nondegenerate_iff_map_ne_dirac' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.nondegenerate_iff_map_ne_dirac
+
+/-- info: 'SpatialStatistics.Randomization.image_support_subset' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.image_support_subset
+
+/-- info: 'SpatialStatistics.Randomization.range_subset_support_map' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Randomization.range_subset_support_map
