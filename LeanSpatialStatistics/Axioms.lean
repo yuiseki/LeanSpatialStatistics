@@ -1044,3 +1044,35 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.support_multivariateGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.support_multivariateGaussian
+
+/-- info: 'SpatialStatistics.PointProcess.thin_sublist' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.thin_sublist
+
+/-- info: 'SpatialStatistics.PointProcess.thin_subset' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.thin_subset
+
+/-- info: 'SpatialStatistics.PointProcess.pairwise_thin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.pairwise_thin
+
+/-- info: 'SpatialStatistics.PointProcess.thin_maximal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.thin_maximal
+
+/-- info: 'SpatialStatistics.PointProcess.rel_of_pairwise' depends on axioms: [propext] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.rel_of_pairwise
+
+/-- info: 'SpatialStatistics.PointProcess.minSep_thin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.minSep_thin
+
+/-- info: 'SpatialStatistics.PointProcess.card_mul_le_thin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.card_mul_le_thin
+
+/-- info: 'SpatialStatistics.PointProcess.thin_valid_every_sample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.thin_valid_every_sample

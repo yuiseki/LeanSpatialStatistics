@@ -25,6 +25,7 @@ import LeanSpatialStatistics.Randomization.Constrained
 import LeanSpatialStatistics.Randomization.Support
 import LeanSpatialStatistics.PointProcess.Basic
 import LeanSpatialStatistics.PointProcess.Design
+import LeanSpatialStatistics.PointProcess.HardCore
 import LeanSpatialStatistics.SpatialRegression.SAR
 import LeanSpatialStatistics.RandomField.SpaceTime
 import LeanSpatialStatistics.RandomField.Block

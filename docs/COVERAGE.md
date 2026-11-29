@@ -166,6 +166,7 @@ reused rather than redefined.
 | --- | --- | --- |
 | Uniform points in a window, mean count `n μ(A ∩ W)/μ(W)` | `PointProcess.uniformPoints`, `PointProcess.count_eq_sum`, `PointProcess.integral_count` | Complete |
 | Hard-core packing bound | `PointProcess.MinSep`, `PointProcess.card_mul_le_of_minSep` | Complete |
+| Hard-core generator: sequential inhibition keeps `r`-separated candidates; sound, subset of the candidates, maximal (rejected candidates within `r` of a kept point), valid for every sample | `PointProcess.thin`, `PointProcess.pairwise_thin`, `PointProcess.minSep_thin`, `PointProcess.thin_subset`, `PointProcess.thin_maximal`, `PointProcess.card_mul_le_thin`, `PointProcess.thin_valid_every_sample` (`PointProcess/HardCore.lean`) | Partial: deterministic guarantees Complete; the law of the thinned configuration (intensity, pair correlation) not computed |
 | Poisson point process, K-function, nearest-neighbour distribution, marks | — | Not Started |
 
 ## 8. Textbooks
