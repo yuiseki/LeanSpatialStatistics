@@ -156,3 +156,71 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.moranI_perm_mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.moranI_perm_mean
+
+/-- info: 'SpatialStatistics.gearyNum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyNum_nonneg
+
+/-- info: 'SpatialStatistics.gearyC_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_nonneg
+
+/-- info: 'SpatialStatistics.gearyC_add_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_add_const
+
+/-- info: 'SpatialStatistics.gearyC_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_smul
+
+/-- info: 'SpatialStatistics.gearyC_perm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_perm
+
+/-- info: 'SpatialStatistics.gearyC_weight_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_weight_smul
+
+/-- info: 'SpatialStatistics.laplacian_mulVec_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.laplacian_mulVec_const
+
+/-- info: 'SpatialStatistics.quadForm_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.quadForm_laplacian
+
+/-- info: 'SpatialStatistics.gearyNum_eq_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyNum_eq_laplacian
+
+/-- info: 'SpatialStatistics.laplacian_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.laplacian_posSemidef
+
+/-- info: 'SpatialStatistics.eq_of_laplacian_quadForm_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.eq_of_laplacian_quadForm_eq_zero
+
+/-- info: 'SpatialStatistics.gearyC_perm_mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_perm_mean
+
+/-- info: 'SpatialStatistics.gearyC_eq_moranI' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_eq_moranI
+
+/-- info: 'SpatialStatistics.sum_localMoran' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_localMoran
+
+/-- info: 'SpatialStatistics.getisOrdG_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.getisOrdG_smul
+
+/-- info: 'SpatialStatistics.getisOrdGStar_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.getisOrdGStar_smul
+
+/-- info: 'SpatialStatistics.getisOrdGStar_not_translation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.getisOrdGStar_not_translation_invariant

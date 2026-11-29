@@ -2,3 +2,5 @@ import LeanSpatialStatistics.Foundations.Basic
 import LeanSpatialStatistics.Foundations.Permutation
 import LeanSpatialStatistics.Weights.Basic
 import LeanSpatialStatistics.Autocorrelation.Moran
+import LeanSpatialStatistics.Autocorrelation.Geary
+import LeanSpatialStatistics.Autocorrelation.Local
