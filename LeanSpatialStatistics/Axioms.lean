@@ -968,3 +968,31 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.Conditional.condExp_eq_linear' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.Conditional.condExp_eq_linear
+
+/-- info: 'SpatialStatistics.integral_sq_increment' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.integral_sq_increment
+
+/-- info: 'SpatialStatistics.tendsto_integral_sq_increment' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.tendsto_integral_sq_increment
+
+/-- info: 'SpatialStatistics.measureReal_ge_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.measureReal_ge_le
+
+/-- info: 'SpatialStatistics.tendsto_measureReal_ge' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.tendsto_measureReal_ge
+
+/-- info: 'SpatialStatistics.isKolmogorovProcess_two' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isKolmogorovProcess_two
+
+/-- info: 'SpatialStatistics.integral_sq_increment_le_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.integral_sq_increment_le_gaussian
+
+/-- info: 'SpatialStatistics.isKolmogorovProcess_gaussianKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isKolmogorovProcess_gaussianKernel
