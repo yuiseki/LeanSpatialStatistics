@@ -324,3 +324,107 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.intrinsic_not_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.intrinsic_not_secondOrder
+
+/-- info: 'SpatialStatistics.dotProduct_mulVec_symm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.dotProduct_mulVec_symm
+
+/-- info: 'SpatialStatistics.krigingRisk_expand' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.krigingRisk_expand
+
+/-- info: 'SpatialStatistics.simpleKriging_decomp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_decomp
+
+/-- info: 'SpatialStatistics.simpleKriging_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_le
+
+/-- info: 'SpatialStatistics.simpleKriging_risk' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_risk
+
+/-- info: 'SpatialStatistics.simpleKriging_solves' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_solves
+
+/-- info: 'SpatialStatistics.simpleKriging_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_unique
+
+/-- info: 'SpatialStatistics.simpleKriging_exact' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.simpleKriging_exact
+
+/-- info: 'SpatialStatistics.ordinaryKriging_decomp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_decomp
+
+/-- info: 'SpatialStatistics.ordinaryKriging_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_le
+
+/-- info: 'SpatialStatistics.ordinaryKriging_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_unique
+
+/-- info: 'SpatialStatistics.ordinaryKriging_solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_solution_unique
+
+/-- info: 'SpatialStatistics.ordinaryKriging_exists' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_exists
+
+/-- info: 'SpatialStatistics.ordinaryKriging_variogram_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_variogram_iff
+
+/-- info: 'SpatialStatistics.ordinaryKriging_exact' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_exact
+
+/-- info: 'SpatialStatistics.ordinaryKriging_not_exact_of_nugget' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ordinaryKriging_not_exact_of_nugget
+
+/-- info: 'SpatialStatistics.skError_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_eq
+
+/-- info: 'SpatialStatistics.variance_linComb_target' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.variance_linComb_target
+
+/-- info: 'SpatialStatistics.skError_mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_mean
+
+/-- info: 'SpatialStatistics.skError_mse' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_mse
+
+/-- info: 'SpatialStatistics.skError_mse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_mse_nonneg
+
+/-- info: 'SpatialStatistics.sk_optimal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sk_optimal
+
+/-- info: 'SpatialStatistics.skError_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_orthogonal
+
+/-- info: 'SpatialStatistics.ok_unbiased_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ok_unbiased_iff
+
+/-- info: 'SpatialStatistics.ok_mse' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ok_mse
+
+/-- info: 'SpatialStatistics.ok_optimal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ok_optimal

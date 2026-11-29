@@ -6,3 +6,5 @@ import LeanSpatialStatistics.Autocorrelation.Geary
 import LeanSpatialStatistics.Autocorrelation.Local
 import LeanSpatialStatistics.RandomField.Covariance
 import LeanSpatialStatistics.Variogram.Basic
+import LeanSpatialStatistics.Kriging.Basic
+import LeanSpatialStatistics.Kriging.Prediction
