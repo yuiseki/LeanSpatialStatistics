@@ -544,3 +544,43 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.midpoint_error_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.midpoint_error_le
+
+/-- info: 'SpatialStatistics.empVariogram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.empVariogram_nonneg
+
+/-- info: 'SpatialStatistics.empVariogram_empty' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.empVariogram_empty
+
+/-- info: 'SpatialStatistics.empVariogram_eq_unordered' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.empVariogram_eq_unordered
+
+/-- info: 'SpatialStatistics.empVariogram_perm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.empVariogram_perm
+
+/-- info: 'SpatialStatistics.integral_empVariogram' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.integral_empVariogram
+
+/-- info: 'SpatialStatistics.sum_zoneTotal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_zoneTotal
+
+/-- info: 'SpatialStatistics.weighted_zoneMean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.weighted_zoneMean
+
+/-- info: 'SpatialStatistics.maup_variance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.maup_variance
+
+/-- info: 'SpatialStatistics.maup_slope' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.maup_slope
+
+/-- info: 'SpatialStatistics.ecological_fallacy' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.ecological_fallacy
