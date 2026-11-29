@@ -1,0 +1,158 @@
+import LeanSpatialStatistics
+
+/-!
+# Axiom audit
+
+Each main theorem is pinned to Lean's three standard axioms (`propext`,
+`Classical.choice`, `Quot.sound`) by `#guard_msgs`: `lake build` fails if a
+theorem starts to depend on anything else (an unfinished proof shows up as
+`sorryAx`). Add new main theorems with `scripts/add_audit.py`.
+-/
+
+/-- info: 'SpatialStatistics.sum_centered' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_centered
+
+/-- info: 'SpatialStatistics.centered_add_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.centered_add_const
+
+/-- info: 'SpatialStatistics.centered_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.centered_smul
+
+/-- info: 'SpatialStatistics.centered_comp_equiv' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.centered_comp_equiv
+
+/-- info: 'SpatialStatistics.sumSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sumSq_eq_zero_iff
+
+/-- info: 'SpatialStatistics.sumSq_comp_equiv' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sumSq_comp_equiv
+
+/-- info: 'SpatialStatistics.sumSq_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sumSq_smul
+
+/-- info: 'SpatialStatistics.exists_perm_pair' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_perm_pair
+
+/-- info: 'SpatialStatistics.sum_perm_single_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_perm_single_eq
+
+/-- info: 'SpatialStatistics.sum_perm_pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_perm_pair_eq
+
+/-- info: 'SpatialStatistics.card_mul_sum_perm_single' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.card_mul_sum_perm_single
+
+/-- info: 'SpatialStatistics.card_mul_sum_perm_pair' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.card_mul_sum_perm_pair
+
+/-- info: 'SpatialStatistics.sum_offDiag_centered' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_offDiag_centered
+
+/-- info: 'SpatialStatistics.rowSum_rowStandardize' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.rowSum_rowStandardize
+
+/-- info: 'SpatialStatistics.rowStandardize_rowStandardized' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.rowStandardize_rowStandardized
+
+/-- info: 'SpatialStatistics.not_rowStandardized_of_isolated' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.not_rowStandardized_of_isolated
+
+/-- info: 'SpatialStatistics.totalWeight_of_rowStandardized' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.totalWeight_of_rowStandardized
+
+/-- info: 'SpatialStatistics.adjMatrix_weights' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.adjMatrix_weights
+
+/-- info: 'SpatialStatistics.spatialLag_add' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spatialLag_add
+
+/-- info: 'SpatialStatistics.spatialLag_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spatialLag_smul
+
+/-- info: 'SpatialStatistics.spatialLag_perm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spatialLag_perm
+
+/-- info: 'SpatialStatistics.spatialLag_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spatialLag_const
+
+/-- info: 'SpatialStatistics.spatialLag_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spatialLag_mem_Icc
+
+/-- info: 'SpatialStatistics.moranI_add_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_add_const
+
+/-- info: 'SpatialStatistics.moranI_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_smul
+
+/-- info: 'SpatialStatistics.moranI_perm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_perm
+
+/-- info: 'SpatialStatistics.moranI_weight_smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_weight_smul
+
+/-- info: 'SpatialStatistics.moranCross_eq_dotProduct' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranCross_eq_dotProduct
+
+/-- info: 'SpatialStatistics.centered_eq_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.centered_eq_mulVec
+
+/-- info: 'SpatialStatistics.moranI_eq_quadForm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_eq_quadForm
+
+/-- info: 'SpatialStatistics.moranI_le_of_rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_le_of_rayleigh
+
+/-- info: 'SpatialStatistics.le_moranI_of_rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.le_moranI_of_rayleigh
+
+/-- info: 'SpatialStatistics.abs_quadForm_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_quadForm_le
+
+/-- info: 'SpatialStatistics.abs_moranI_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.abs_moranI_le
+
+/-- info: 'SpatialStatistics.moranI_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_counterexample
+
+/-- info: 'SpatialStatistics.card_mul_sum_perm_centered' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.card_mul_sum_perm_centered
+
+/-- info: 'SpatialStatistics.moranI_perm_mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_perm_mean

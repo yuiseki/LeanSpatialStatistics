@@ -1,0 +1,19 @@
+name: Lean Action CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+      # Builds the library, the examples and the axiom audit
+      # (LeanSpatialStatistics/Axioms.lean pins every main theorem to the
+      # three standard axioms with #guard_msgs), using the Mathlib cache.
+      - uses: leanprover/lean-action@v1
+      - name: No sorry, admit, project axiom or escape hatch; root imports every module
+        run: scripts/audit_axioms.sh
