@@ -916,3 +916,55 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.Randomization.range_subset_support_map' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.Randomization.range_subset_support_map
+
+/-- info: 'SpatialStatistics.Conditional.covY_symm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.covY_symm
+
+/-- info: 'SpatialStatistics.Conditional.memLp_gainSum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.memLp_gainSum
+
+/-- info: 'SpatialStatistics.Conditional.memLp_residual' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.memLp_residual
+
+/-- info: 'SpatialStatistics.Conditional.covariance_gainSum_left' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.covariance_gainSum_left
+
+/-- info: 'SpatialStatistics.Conditional.covariance_residual_obs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.covariance_residual_obs
+
+/-- info: 'SpatialStatistics.Conditional.covariance_residual' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.covariance_residual
+
+/-- info: 'SpatialStatistics.Conditional.covY_mulVec_gain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.covY_mulVec_gain
+
+/-- info: 'SpatialStatistics.Conditional.gain_eq_simpleKriging' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.gain_eq_simpleKriging
+
+/-- info: 'SpatialStatistics.Conditional.schur_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.schur_posSemidef
+
+/-- info: 'SpatialStatistics.Conditional.schur_of_block' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.schur_of_block
+
+/-- info: 'SpatialStatistics.Conditional.hasGaussianLaw_residual_obs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.hasGaussianLaw_residual_obs
+
+/-- info: 'SpatialStatistics.Conditional.indepFun_residual_obs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.indepFun_residual_obs
+
+/-- info: 'SpatialStatistics.Conditional.condExp_eq_linear' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condExp_eq_linear

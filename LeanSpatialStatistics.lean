@@ -15,6 +15,7 @@ import LeanSpatialStatistics.Variogram.Empirical
 import LeanSpatialStatistics.Aggregation.MAUP
 import LeanSpatialStatistics.RandomField.Kernel
 import LeanSpatialStatistics.RandomField.Gaussian
+import LeanSpatialStatistics.RandomField.Conditional
 import LeanSpatialStatistics.Variogram.Models
 import LeanSpatialStatistics.RandomField.Tobler
 import LeanSpatialStatistics.Randomization.Basic

@@ -31,7 +31,24 @@ it does and does not guarantee.
   function, even a continuous one; with a known Lipschitz constant the
   possible values are exactly an interval controlled by the fill distance.
 - Aggregation: totals and weighted means; MAUP and ecological-fallacy
-  counterexamples.
+  counterexamples; block averages of a field on finite blocks.
+- PSD kernels: closure under sums, products, limits and pullbacks; Gaussian,
+  exponential (on `ℝ` and in `ℓ¹`), periodic and space–time models; distance
+  decay does not imply PSD. Finite-dimensional Gaussian fields `μ + Lε`,
+  PSD kernels as exactly the covariances of finite families, consistency of
+  the finite-dimensional laws.
+- Conditioning: for jointly Gaussian vectors with invertible observation
+  covariance, the residual is independent of the observations, its
+  covariance is the Schur complement, and the conditional expectation is the
+  simple-kriging predictor (Gaussian process regression = simple kriging).
+- Universal kriging (unbiasedness, optimality, uniqueness); SAR/CAR/GMRF
+  precision matrices; Tobler's first law as a model assumption, with
+  counterexamples in both directions.
+- Point patterns: fixed-count CSR, hard-core packing, covering and
+  separation bounds.
+- Constrained domain randomization: deterministic, compositional and almost
+  sure validity preservation; nonconstant generator versus nondegenerate law
+  versus support.
 
 Status, theorem tables and the textbook coverage ledger: `docs/COVERAGE.md`.
 Known limits: `docs/LIMITATIONS.md`. Plan: `docs/ROADMAP.md`. Sources:

@@ -73,7 +73,7 @@ reused rather than redefined.
 | Consistency of finite-dimensional Gaussian laws (marginalisation) | `isProjectiveMeasureFamily_kernelFamily`, `covariance_kernelFamily` | Complete |
 | Kolmogorov extension to a field on all of `S` | — | Blocked (not in Mathlib v4.34.0) |
 | Sample path regularity, continuous modifications | — | Not Started (Mathlib has `IsKolmogorovProcess`, not used yet) |
-| Conditional Gaussian distribution, GP regression = kriging as conditional expectation | — | Blocked (no conditional Gaussian in Mathlib) |
+| Conditional Gaussian distribution, GP regression = kriging as conditional expectation | `covariance_residual_obs`, `covariance_residual`, `schur_posSemidef`, `schur_of_block`, `indepFun_residual_obs`, `condExp_eq_linear`, `gain_eq_simpleKriging` (`RandomField/Conditional.lean`) | Partial: for invertible `Σyy` and measurable vectors, residual uncorrelated with and (Gaussian) independent of the observations, residual covariance = Schur complement (PSD), `E[X | σ(Y)]` = linear predictor = simple kriging Complete; the regular conditional law (`condDistrib`) and singular `Σyy` Not Started. Unblocked by Mathlib's `HasGaussianLaw.indepFun_of_covariance_eval` |
 
 ### Covariance and variogram models
 
@@ -116,7 +116,7 @@ reused rather than redefined.
 | Exactness without noise; failure with a nugget | `simpleKriging_exact`, `ordinaryKriging_exact`, `ordinaryKriging_not_exact_of_nugget` | Complete |
 | Kriging weights can be negative | `Examples.simpleKriging_negative_weight` | Counterexample |
 | Universal kriging: unbiased iff `Fᵀ w = f₀`; optimality and uniqueness of the bordered system | `universal_unbiased_iff`, `universalKriging_decomp`, `universalKriging_le`, `universalKriging_unique` | Partial (existence under full column rank not proved) |
-| Gaussian process regression = conditional expectation | — | Not Started |
+| Gaussian process regression = conditional expectation | `condExp_eq_linear`, `gain_eq_simpleKriging`, `covY_mulVec_gain` | Complete for invertible observation covariance (jointly Gaussian, measurable); singular case Not Started |
 | Relation to L² orthogonal projection | `skError_orthogonal` (orthogonality only) | Partial |
 
 ## 5. Sampling and identifiability
@@ -142,8 +142,8 @@ reused rather than redefined.
 
 | Topic | Status |
 | --- | --- |
-| Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
-| SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence ↔ zero precision entries Blocked (no conditional Gaussian laws in Mathlib) |
+| Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Partial: fixed-count CSR (binomial process) and its intensity in §10; Poisson process, moment measures and K-function Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
+| SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence ↔ zero precision entries Not Started (formerly Blocked; the conditional Gaussian tools of `RandomField/Conditional.lean` now exist) |
 | Space–time covariance: separable models PSD; a non-separable valid model | Complete: `separable_psd`, `nonseparable_gaussian_psd`, `nonseparable_gaussian_not_separable` |
 
 ## 9. Constrained domain randomization (`Randomization/Basic.lean`)
@@ -155,7 +155,9 @@ reused rather than redefined.
 | Almost sure preservation, pushforward law, random initial worlds | `Randomization.ae_valid`, `Randomization.map_invalid_eq_zero`, `Randomization.ae_valid_random` | Complete |
 | Valid but degenerate; valid but not covering | `Randomization.valid_but_degenerate`, `Randomization.valid_but_not_covering` | Counterexample |
 | Nontriviality for a concrete generator | `Randomization.nontrivial_example` | Complete |
-| Support of generated laws in general | — | Not Started |
+| Support of generated laws in general | `Randomization.image_support_subset`, `Randomization.range_subset_support_map` (`Randomization/Diversity.lean`) | Partial: continuous generators map input support into output support; full-support inputs cover the range. Support of a specific Gaussian law not proved |
+| Nonconstant map vs nondegenerate law | `Randomization.Nonconstant`, `Randomization.Nondegenerate`, `Randomization.Nondegenerate.nonconstant`, `Randomization.nonconstant_but_degenerate`, `Randomization.map_ne_dirac`, `Randomization.nondegenerate_iff_map_ne_dirac` | Complete (with counterexample to the converse) |
+| Nondegeneracy from a Gaussian statistic | `Randomization.Nondegenerate.of_comp`, `Randomization.nondegenerate_of_hasGaussianLaw` | Complete |
 
 ## 10. Point patterns (`PointProcess/Basic.lean`)
 
@@ -170,10 +172,10 @@ reused rather than redefined.
 | Source | Chapters | Coverage |
 | --- | --- | --- |
 | Cressie, *Statistics for Spatial Data* (rev. ed. 1993) | Ch. 2 (geostatistics: stationarity, variogram, estimation, models) | Partial: §2.3 stationarity, variogram properties, classical estimator; models surveyed only |
-| | Ch. 3 (kriging) | Partial: simple and ordinary kriging complete; universal, block, lognormal kriging not started |
-| | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means complete; SAR/CAR not started |
-| | Ch. 8 (point patterns) | Not Started |
-| Cressie & Wikle, *Statistics for Spatio-Temporal Data* (2011) | spatio-temporal covariance, dynamical models | Not Started |
-| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Not Started |
+| | Ch. 3 (kriging) | Partial: simple and ordinary kriging complete; universal kriging partial (unbiasedness, optimality, uniqueness); simple kriging as Gaussian conditional expectation complete; block and lognormal kriging not started |
+| | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means complete; SAR/CAR precision and solution partial; randomization variances not started |
+| | Ch. 8 (point patterns) | Partial: fixed-count CSR mean count, hard-core packing bound; Poisson process and K-function not started |
+| Cressie & Wikle, *Statistics for Spatio-Temporal Data* (2011) | spatio-temporal covariance, dynamical models | Partial: separable and one non-separable space–time covariance; dynamical models not started |
+| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Partial: CSR conditional on the count (mean count); K-function and nearest-neighbour distances not started |
 | Baddeley, Rubak, Turner, *Spatial Point Patterns* (2015) | windows, intensity, K, edge correction | Not Started (data types only) |
-| Chilès & Delfiner, *Geostatistics* (2nd ed. 2012) | variogram (conditional negative definiteness), kriging, change of support | Partial: CND, simple/ordinary kriging, nugget and exactness; change of support not started |
+| Chilès & Delfiner, *Geostatistics* (2nd ed. 2012) | variogram (conditional negative definiteness), kriging, change of support | Partial: CND, simple/ordinary kriging, nugget and exactness; change of support on finite blocks; continuous blocks not started |

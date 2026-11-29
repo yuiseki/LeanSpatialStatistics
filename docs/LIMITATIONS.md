@@ -7,24 +7,31 @@
   a convention and not the statistic. The theorems carry the nondegeneracy
   hypotheses explicitly (`MoranDefined`, `sumSq z ≠ 0`, `(binPairs B).Nonempty`).
 - **Finite-dimensional theory only.** Random fields are families of random
-  variables; nothing about sample paths, measurability in the location, or
-  existence of a field with a prescribed covariance (Kolmogorov extension,
-  Gaussian processes) is formalized. A PSD kernel is not shown to be the
-  covariance of some field.
+  variables; nothing about sample paths or measurability in the location is
+  formalized. A PSD kernel is shown to be the covariance of a Gaussian vector
+  on every finite set of locations, and these laws are consistent, but the
+  projective limit (Kolmogorov extension, a field on all locations) is not
+  constructed.
 - **Kriging optimality** is optimality among linear predictors for the
   assumed covariance. It is not a statement about the correctness of that
-  covariance for real data, and Gaussian conditional-expectation optimality
-  is not formalized. Universal kriging is not formalized.
+  covariance for real data. For jointly Gaussian vectors with invertible
+  observation covariance the simple-kriging predictor is the conditional
+  expectation (`condExp_eq_linear`); the regular conditional law and the
+  singular case are not formalized. Universal kriging: existence of the
+  bordered solution under full column rank is not proved.
 - **Moran's I bounds** use a Rayleigh-quotient hypothesis; the identification
   of the best constant with an eigenvalue of `M W M` is not proved here.
   Randomization variances of I and C, and significance testing, are absent.
 - **Stationarity.** Second-order stationarity not implying strict
   stationarity, isotropy versus anisotropy examples, and invariance under
-  rotations of the sphere are not formalized. Covariance model validity
-  (spherical, exponential, Gaussian, Matérn) is recorded from the literature
-  only.
-- **Point processes, SAR/CAR/GMRF, change of support, triangulation-based
-  interpolation, cross-validation**: not started.
-- **No dependency on the siblings yet.** The metric Voronoi cell and the
-  plane are defined generally here; connecting to LeanComputationalGeometry's
-  Voronoi diagrams and triangulations (and to `Point2D`) is future work.
+  rotations of the sphere are not formalized. Gaussian and exponential (on
+  `ℝ`, `ℓ¹`) models are proved PSD; the spherical, Matérn and Euclidean
+  exponential models on `ℝⁿ` (`n ≥ 2`) are recorded from the literature only.
+- **Point processes**: only a fixed number of uniform points and hard-core
+  bounds; no Poisson process or K-function. **SAR/CAR/GMRF**: precision
+  matrices and solutions, not conditional independence. **Change of
+  support**: finite blocks only. **Cross-validation**: not started.
+- **No dependency on the siblings.** Statements that need another library
+  (terrain interpolation on LeanComputationalGeometry's triangles, spherical
+  kernels with LeanGeodesy, the integrated world generator) live in the joint
+  library `joint/JointWorld` of LeanGeodesy, built by `scripts/joint_check.sh`.
