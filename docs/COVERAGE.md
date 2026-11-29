@@ -127,7 +127,7 @@ reused rather than redefined.
 | Continuity (even Lipschitz with unknown constant) does not help | `not_identifiable_continuous` | Counterexample |
 | Known Lipschitz constant: bounds, attained by McShane envelopes | `lipschitz_bounds`, `upperEnv_lipschitz`, `lowerEnv_lipschitz`, `envelopes_at`, `exists_lipschitz_extension` | Complete |
 | Width `≤ 2 L dist` to the data; fill-distance bound `L h` | `envelope_width_le`, `midpoint_error_le` | Complete |
-| Separation distance, covering radius, cross-validation | — | Not Started |
+| Separation distance, covering radius, cross-validation | `Covers`, `measure_le_card_mul_of_covers`, `covers_minSep_bound`, `covers_minSep_real` (`PointProcess/Design.lean`) | Partial: covering and packing bounds and their combination (fill distance and separation constrain each other; on `[0,1]`, `r ≤ 2h(1+r)`) Complete; cross-validation and fill-distance error bounds of kernel interpolation Not Started |
 
 ## 6. Aggregation and change of support
 

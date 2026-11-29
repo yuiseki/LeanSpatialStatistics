@@ -872,3 +872,15 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.blockCov_whiteNoise_self' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.blockCov_whiteNoise_self
+
+/-- info: 'SpatialStatistics.PointProcess.measure_le_card_mul_of_covers' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.measure_le_card_mul_of_covers
+
+/-- info: 'SpatialStatistics.PointProcess.covers_minSep_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.covers_minSep_bound
+
+/-- info: 'SpatialStatistics.PointProcess.covers_minSep_real' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.covers_minSep_real
