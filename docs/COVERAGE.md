@@ -115,7 +115,7 @@ reused rather than redefined.
 | Ordinary kriging: MSE, optimality, uniqueness, existence, variogram form | `ok_mse`, `ok_optimal`, `ordinaryKriging_le`, `ordinaryKriging_unique`, `ordinaryKriging_solution_unique`, `ordinaryKriging_exists`, `ordinaryKriging_variogram_iff` | Complete |
 | Exactness without noise; failure with a nugget | `simpleKriging_exact`, `ordinaryKriging_exact`, `ordinaryKriging_not_exact_of_nugget` | Complete |
 | Kriging weights can be negative | `Examples.simpleKriging_negative_weight` | Counterexample |
-| Universal kriging | — | Not Started |
+| Universal kriging: unbiased iff `Fᵀ w = f₀`; optimality and uniqueness of the bordered system | `universal_unbiased_iff`, `universalKriging_decomp`, `universalKriging_le`, `universalKriging_unique` | Partial (existence under full column rank not proved) |
 | Gaussian process regression = conditional expectation | — | Not Started |
 | Relation to L² orthogonal projection | `skError_orthogonal` (orthogonality only) | Partial |
 
@@ -143,7 +143,8 @@ reused rather than redefined.
 | Topic | Status |
 | --- | --- |
 | Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
-| SAR, CAR, GMRF, precision matrices | Not Started (the Laplacian results of §2 are the first step) |
+| SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence ↔ zero precision entries Blocked (no conditional Gaussian laws in Mathlib) |
+| Space–time covariance: separable models PSD; a non-separable valid model | Complete: `separable_psd`, `nonseparable_gaussian_psd`, `nonseparable_gaussian_not_separable` |
 
 ## 9. Constrained domain randomization (`Randomization/Basic.lean`)
 

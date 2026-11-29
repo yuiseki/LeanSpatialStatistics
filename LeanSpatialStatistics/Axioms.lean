@@ -792,3 +792,59 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.PointProcess.card_mul_le_of_minSep' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.PointProcess.card_mul_le_of_minSep
+
+/-- info: 'SpatialStatistics.precision_posDef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.precision_posDef
+
+/-- info: 'SpatialStatistics.covariance_of_precision' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covariance_of_precision
+
+/-- info: 'SpatialStatistics.exists_gmrf' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_gmrf
+
+/-- info: 'SpatialStatistics.sar_solution' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sar_solution
+
+/-- info: 'SpatialStatistics.sar_covariance_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sar_covariance_posSemidef
+
+/-- info: 'SpatialStatistics.laplacian_add_nugget_posDef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.laplacian_add_nugget_posDef
+
+/-- info: 'SpatialStatistics.separable_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.separable_psd
+
+/-- info: 'SpatialStatistics.norm_stMap_sq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.norm_stMap_sq
+
+/-- info: 'SpatialStatistics.nonseparable_gaussian_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.nonseparable_gaussian_psd
+
+/-- info: 'SpatialStatistics.nonseparable_gaussian_not_separable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.nonseparable_gaussian_not_separable
+
+/-- info: 'SpatialStatistics.universal_unbiased_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.universal_unbiased_iff
+
+/-- info: 'SpatialStatistics.universalKriging_decomp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.universalKriging_decomp
+
+/-- info: 'SpatialStatistics.universalKriging_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.universalKriging_le
+
+/-- info: 'SpatialStatistics.universalKriging_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.universalKriging_unique

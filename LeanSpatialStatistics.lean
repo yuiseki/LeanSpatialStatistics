@@ -19,3 +19,6 @@ import LeanSpatialStatistics.Variogram.Models
 import LeanSpatialStatistics.RandomField.Tobler
 import LeanSpatialStatistics.Randomization.Basic
 import LeanSpatialStatistics.PointProcess.Basic
+import LeanSpatialStatistics.SpatialRegression.SAR
+import LeanSpatialStatistics.RandomField.SpaceTime
+import LeanSpatialStatistics.Kriging.Universal
