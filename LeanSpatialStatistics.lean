@@ -22,6 +22,7 @@ import LeanSpatialStatistics.RandomField.Tobler
 import LeanSpatialStatistics.Randomization.Basic
 import LeanSpatialStatistics.Randomization.Diversity
 import LeanSpatialStatistics.Randomization.Constrained
+import LeanSpatialStatistics.Randomization.Support
 import LeanSpatialStatistics.PointProcess.Basic
 import LeanSpatialStatistics.PointProcess.Design
 import LeanSpatialStatistics.SpatialRegression.SAR

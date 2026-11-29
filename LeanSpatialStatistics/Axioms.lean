@@ -1028,3 +1028,19 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.Randomization.all_hold_ge' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.Randomization.all_hold_ge
+
+/-- info: 'SpatialStatistics.gaussianReal_isOpenPosMeasure' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gaussianReal_isOpenPosMeasure
+
+/-- info: 'SpatialStatistics.stdGaussian_isOpenPosMeasure' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.stdGaussian_isOpenPosMeasure
+
+/-- info: 'SpatialStatistics.multivariateGaussian_isOpenPosMeasure' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.multivariateGaussian_isOpenPosMeasure
+
+/-- info: 'SpatialStatistics.support_multivariateGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.support_multivariateGaussian
