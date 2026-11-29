@@ -224,3 +224,103 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.getisOrdGStar_not_translation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.getisOrdGStar_not_translation_invariant
+
+/-- info: 'SpatialStatistics.covFn_comm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covFn_comm
+
+/-- info: 'SpatialStatistics.covFn_self' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covFn_self
+
+/-- info: 'SpatialStatistics.covFn_self_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covFn_self_nonneg
+
+/-- info: 'SpatialStatistics.variance_linComb' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.variance_linComb
+
+/-- info: 'SpatialStatistics.quadForm_covFn_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.quadForm_covFn_nonneg
+
+/-- info: 'SpatialStatistics.covFn_isPSDKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covFn_isPSDKernel
+
+/-- info: 'SpatialStatistics.covMatrix_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covMatrix_posSemidef
+
+/-- info: 'SpatialStatistics.sq_covariance_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sq_covariance_le
+
+/-- info: 'SpatialStatistics.constKernel_isPSDKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.constKernel_isPSDKernel
+
+/-- info: 'SpatialStatistics.constKernel_not_strictPD' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.constKernel_not_strictPD
+
+/-- info: 'SpatialStatistics.whiteNoise_isPSDKernel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.whiteNoise_isPSDKernel
+
+/-- info: 'SpatialStatistics.covMatrix_noisy' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covMatrix_noisy
+
+/-- info: 'SpatialStatistics.cov_eq_zero_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cov_eq_zero_of_indep
+
+/-- info: 'SpatialStatistics.posDef_add_nugget' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.posDef_add_nugget
+
+/-- info: 'SpatialStatistics.SecondOrder.incrementsL2' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.SecondOrder.incrementsL2
+
+/-- info: 'SpatialStatistics.semivariogram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_nonneg
+
+/-- info: 'SpatialStatistics.semivariogram_comm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_comm
+
+/-- info: 'SpatialStatistics.semivariogram_self' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_self
+
+/-- info: 'SpatialStatistics.semivariogram_eq_half_mean_sq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_eq_half_mean_sq
+
+/-- info: 'SpatialStatistics.semivariogram_eq_covFn' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_eq_covFn
+
+/-- info: 'SpatialStatistics.semivariogram_cnd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_cnd
+
+/-- info: 'SpatialStatistics.semivariogram_stationary' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.semivariogram_stationary
+
+/-- info: 'SpatialStatistics.secondOrder_imp_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.secondOrder_imp_intrinsic
+
+/-- info: 'SpatialStatistics.strict_imp_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.strict_imp_secondOrder
+
+/-- info: 'SpatialStatistics.intrinsic_not_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.intrinsic_not_secondOrder

@@ -4,3 +4,5 @@ import LeanSpatialStatistics.Weights.Basic
 import LeanSpatialStatistics.Autocorrelation.Moran
 import LeanSpatialStatistics.Autocorrelation.Geary
 import LeanSpatialStatistics.Autocorrelation.Local
+import LeanSpatialStatistics.RandomField.Covariance
+import LeanSpatialStatistics.Variogram.Basic
