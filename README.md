@@ -10,6 +10,29 @@ The aim is not to reimplement statistical software, but to make precise why
 each statistic or predictor works, which assumptions it depends on, and what
 it does and does not guarantee.
 
+## What is proved
+
+- Spatial weights and the spatial lag; Moran's I (invariances, quadratic
+  form, bounds, a counterexample to `I ∈ [−1, 1]`, mean `−1/(n−1)` under the
+  random permutation model); Geary's C (invariances, Laplacian form, mean `1`,
+  relation to Moran's I); local Moran and Getis–Ord.
+- Random fields: covariance kernels are positive semidefinite, Cauchy–Schwarz,
+  observation noise and nuggets; the semivariogram, its conditional negative
+  definiteness, strict / second-order / intrinsic stationarity with a
+  counterexample; the empirical semivariogram and its expectation.
+- Interpolation: IDW and nearest neighbour with invariances and Lipschitz
+  error bounds.
+- Kriging derived from quadratic optimization and the probability model:
+  simple kriging (best linear predictor, orthogonality, uniqueness),
+  ordinary kriging (unbiased iff weights sum to one, best linear unbiased
+  predictor, existence, variogram form, exactness and its failure with a
+  nugget).
+- Limits of estimation: finitely many observations do not identify a
+  function, even a continuous one; with a known Lipschitz constant the
+  possible values are exactly an interval controlled by the fill distance.
+- Aggregation: totals and weighted means; MAUP and ecological-fallacy
+  counterexamples.
+
 Status, theorem tables and the textbook coverage ledger: `docs/COVERAGE.md`.
 Known limits: `docs/LIMITATIONS.md`. Plan: `docs/ROADMAP.md`. Sources:
 `docs/REFERENCE.md`.
