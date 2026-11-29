@@ -588,3 +588,79 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.weightGraph_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.weightGraph_adj_iff
+
+/-- info: 'SpatialStatistics.isPSDKernel_iff_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_iff_posSemidef
+
+/-- info: 'SpatialStatistics.IsPSDKernel.add' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.add
+
+/-- info: 'SpatialStatistics.IsPSDKernel.smul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.smul
+
+/-- info: 'SpatialStatistics.IsPSDKernel.comp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.comp
+
+/-- info: 'SpatialStatistics.IsPSDKernel.mul_left_right' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.mul_left_right
+
+/-- info: 'SpatialStatistics.isPSDKernel_one' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_one
+
+/-- info: 'SpatialStatistics.isPSDKernel_inner' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_inner
+
+/-- info: 'SpatialStatistics.IsPSDKernel.mul' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.mul
+
+/-- info: 'SpatialStatistics.IsPSDKernel.pow' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.pow
+
+/-- info: 'SpatialStatistics.isPSDKernel_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_of_tendsto
+
+/-- info: 'SpatialStatistics.IsPSDKernel.exp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.exp
+
+/-- info: 'SpatialStatistics.isPSDKernel_measure_inter' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_measure_inter
+
+/-- info: 'SpatialStatistics.isPSDKernel_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_gaussian
+
+/-- info: 'SpatialStatistics.isPSDKernel_gaussian_comp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_gaussian_comp
+
+/-- info: 'SpatialStatistics.isPSDKernel_exp_two_min' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_exp_two_min
+
+/-- info: 'SpatialStatistics.isPSDKernel_exp_abs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_exp_abs
+
+/-- info: 'SpatialStatistics.isPSDKernel_exp_l1' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_exp_l1
+
+/-- info: 'SpatialStatistics.stepKernel_antitone' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.stepKernel_antitone
+
+/-- info: 'SpatialStatistics.decay_not_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.decay_not_psd

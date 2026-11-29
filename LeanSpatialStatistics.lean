@@ -13,3 +13,4 @@ import LeanSpatialStatistics.Interpolation.Nearest
 import LeanSpatialStatistics.Sampling.Identifiability
 import LeanSpatialStatistics.Variogram.Empirical
 import LeanSpatialStatistics.Aggregation.MAUP
+import LeanSpatialStatistics.RandomField.Kernel
