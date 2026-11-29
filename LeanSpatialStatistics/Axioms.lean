@@ -780,3 +780,15 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.Randomization.nontrivial_example' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.Randomization.nontrivial_example
+
+/-- info: 'SpatialStatistics.PointProcess.count_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.count_eq_sum
+
+/-- info: 'SpatialStatistics.PointProcess.integral_count' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.integral_count
+
+/-- info: 'SpatialStatistics.PointProcess.card_mul_le_of_minSep' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.PointProcess.card_mul_le_of_minSep

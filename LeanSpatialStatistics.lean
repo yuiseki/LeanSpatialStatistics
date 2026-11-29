@@ -18,3 +18,4 @@ import LeanSpatialStatistics.RandomField.Gaussian
 import LeanSpatialStatistics.Variogram.Models
 import LeanSpatialStatistics.RandomField.Tobler
 import LeanSpatialStatistics.Randomization.Basic
+import LeanSpatialStatistics.PointProcess.Basic

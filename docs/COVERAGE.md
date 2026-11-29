@@ -59,17 +59,45 @@ reused rather than redefined.
 | Isotropy | `IsotropicCov` | Partial (definition only); sphere rotation invariance not defined |
 | Empirical semivariogram: ordered = unordered pairs, relabelling, empty bins, expectation | `empVariogram_eq_unordered`, `empVariogram_perm`, `empVariogram_empty`, `integral_empVariogram` | Complete |
 
-### Covariance and variogram models (literature survey; validity not formalized unless stated)
+### PSD kernels and Gaussian fields (`RandomField/Kernel.lean`, `RandomField/Gaussian.lean`)
+
+| Property | Theorem | Status |
+| --- | --- | --- |
+| PSD kernel ⟺ every kernel matrix PSD | `isPSDKernel_iff_posSemidef`, `IsPSDKernel.posSemidef` | Complete |
+| Closure: sums, nonnegative multiples, pullbacks, rescaling, feature maps, Schur products, powers, pointwise limits, exp | `IsPSDKernel.add`, `.smul`, `.comp`, `.mul_left_right`, `isPSDKernel_inner`, `.mul`, `.pow`, `isPSDKernel_of_tendsto`, `.exp` | Complete |
+| Measures of intersections are PSD | `isPSDKernel_measure_inter` | Complete |
+| Anisotropic transforms preserve PSD | `isPSDKernel_gaussian_comp`, `IsPSDKernel.comp` | Complete |
+| Distance decay does not imply PSD | `decay_not_psd` | Counterexample |
+| `μ + L ε` has mean `μ`, covariance `L Lᵀ`; same law for every factor (singular allowed) | `integral_id_affineGaussian`, `covarianceBilin_affineGaussian`, `covariance_eval_affineGaussian`, `affineGaussian_eq` | Complete (Mathlib `multivariateGaussian`) |
+| PSD kernels are exactly the covariances of finite families | `isPSDKernel_iff_exists_field` | Complete |
+| Consistency of finite-dimensional Gaussian laws (marginalisation) | `isProjectiveMeasureFamily_kernelFamily`, `covariance_kernelFamily` | Complete |
+| Kolmogorov extension to a field on all of `S` | — | Blocked (not in Mathlib v4.34.0) |
+| Sample path regularity, continuous modifications | — | Not Started (Mathlib has `IsKolmogorovProcess`, not used yet) |
+| Conditional Gaussian distribution, GP regression = kriging as conditional expectation | — | Blocked (no conditional Gaussian in Mathlib) |
+
+### Covariance and variogram models
 
 | Model | Valid as | Spaces (literature) | Here |
 | --- | --- | --- | --- |
 | Constant | covariance, PSD not PD | any set | `constKernel_isPSDKernel` (Complete) |
-| White noise / nugget | covariance, PSD (PD on distinct points) | any set | `whiteNoise_isPSDKernel` (Complete) |
-| Linear `γ(h) = c‖h‖` | variogram only (unbounded, no covariance) | `ℝᵈ`, all `d` | Not Started |
+| White noise / nugget | covariance, PSD | any set | `whiteNoise_isPSDKernel` (Complete) |
+| Gaussian `exp(−‖x − y‖²)` | covariance | every real inner product space, anisotropic versions | `isPSDKernel_gaussian`, `isPSDKernel_gaussian_comp` (Complete) |
+| Exponential `exp(−|x − y|)` | covariance | `ℝ`; `ℓ¹` version on `ℝⁿ` | `isPSDKernel_exp_abs`, `isPSDKernel_exp_l1` (Complete); Euclidean-norm version on `ℝⁿ`, `n ≥ 2`: Not Started |
+| Linear variogram `|h|` | variogram only | `ℝ` | `isCNDKernel_abs`, `abs_not_psd`, `linear_variogram_not_stationary` (Complete, Counterexample) |
 | Spherical | covariance | `ℝᵈ`, `d ≤ 3` only | Not Started |
-| Exponential `e^{−h/a}` | covariance | `ℝᵈ` all `d`; sphere with geodesic distance | Not Started |
-| Gaussian `e^{−(h/a)²}` | covariance | `ℝᵈ` all `d`; **not** valid on the sphere with geodesic distance (Gneiting 2013) | Not Started |
-| Matérn `ν` | covariance | `ℝᵈ` all `d`; on the sphere with geodesic distance only for `ν ≤ 1/2` | Not Started |
+| Matérn `ν` | covariance | `ℝᵈ` all `d`; sphere with geodesic distance only `ν ≤ 1/2` | Not Started (needs Bessel functions) |
+| `cos(s − t)` (periodic) | covariance | `ℝ` | `cos_isPSDKernel` (Complete) |
+| Gaussian with geodesic distance on `S²` | **not** a covariance | sphere | `JointWorld.geodesicGaussian_not_psd` (Counterexample, joint library); chordal version PSD: `JointWorld.chordalGaussian_psd` |
+
+### Tobler's first law (`RandomField/Tobler.lean`)
+
+| Property | Theorem | Status |
+| --- | --- | --- |
+| Distance decay as a property of a kernel | `DistanceDecay` | Complete (definition) |
+| PSD does not imply decay | `cos_isPSDKernel`, `cos_not_distanceDecay` | Counterexample |
+| Decay is compatible with no dependence (white noise) | `whiteNoise_distanceDecay` | Complete |
+| A sample's Moran's I does not determine the covariance | `deterministic_field_cov_zero` with `moranI_counterexample` | Counterexample |
+| Stationarity, isotropy, heterogeneity, scale dependence relations | partly in §3 | Partial |
 
 ## 4. Interpolation and kriging
 
@@ -116,6 +144,25 @@ reused rather than redefined.
 | --- | --- |
 | Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
 | SAR, CAR, GMRF, precision matrices | Not Started (the Laplacian results of §2 are the first step) |
+
+## 9. Constrained domain randomization (`Randomization/Basic.lean`)
+
+| Property | Theorem | Status |
+| --- | --- | --- |
+| Deterministic validity preservation | `Randomization.valid_of_preserves` | Complete |
+| Compositional preservation | `Randomization.valid_foldr`, `Randomization.PreservesValidity.comp` | Complete |
+| Almost sure preservation, pushforward law, random initial worlds | `Randomization.ae_valid`, `Randomization.map_invalid_eq_zero`, `Randomization.ae_valid_random` | Complete |
+| Valid but degenerate; valid but not covering | `Randomization.valid_but_degenerate`, `Randomization.valid_but_not_covering` | Counterexample |
+| Nontriviality for a concrete generator | `Randomization.nontrivial_example` | Complete |
+| Support of generated laws in general | — | Not Started |
+
+## 10. Point patterns (`PointProcess/Basic.lean`)
+
+| Property | Theorem | Status |
+| --- | --- | --- |
+| Uniform points in a window, mean count `n μ(A ∩ W)/μ(W)` | `PointProcess.uniformPoints`, `PointProcess.count_eq_sum`, `PointProcess.integral_count` | Complete |
+| Hard-core packing bound | `PointProcess.MinSep`, `PointProcess.card_mul_le_of_minSep` | Complete |
+| Poisson point process, K-function, nearest-neighbour distribution, marks | — | Not Started |
 
 ## 8. Textbooks
 

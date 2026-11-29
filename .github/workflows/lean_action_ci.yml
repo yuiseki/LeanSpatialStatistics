@@ -17,3 +17,36 @@ jobs:
       - uses: leanprover/lean-action@v1
       - name: No sorry, admit, project axiom or escape hatch; root imports every module
         run: scripts/audit_axioms.sh
+
+  # LeanSpatialStatistics joins LeanGeodesy, LeanGeospatial and
+  # LeanComputationalGeometry in the joint check: the four must pin the same
+  # toolchain and Mathlib, and LeanGeodesy's `joint/JointWorld` library (the
+  # theorems that join all four) must build. Siblings are taken from the
+  # branch of the same name when it exists, otherwise from main.
+  joint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: LeanSpatialStatistics
+      - name: Check out the sibling libraries
+        run: |
+          branch="${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
+          for sib in LeanGeodesy LeanGeospatial LeanComputationalGeometry; do
+            if git ls-remote --exit-code --heads "https://github.com/yuiseki/$sib" "$branch" > /dev/null; then
+              ref="$branch"
+            else
+              ref=main
+            fi
+            echo "Using $sib $ref"
+            git clone --depth 1 --branch "$ref" "https://github.com/yuiseki/$sib" "$sib"
+          done
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: The four libraries share one foundation
+        env:
+          LEAN_SPATIAL_STATISTICS: LeanSpatialStatistics
+        run: LeanSpatialStatistics/scripts/joint_check.sh LeanGeodesy LeanGeospatial LeanComputationalGeometry joint
