@@ -664,3 +664,43 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.decay_not_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.decay_not_psd
+
+/-- info: 'SpatialStatistics.integral_id_affineGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.integral_id_affineGaussian
+
+/-- info: 'SpatialStatistics.covarianceBilin_affineGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covarianceBilin_affineGaussian
+
+/-- info: 'SpatialStatistics.covariance_eval_affineGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covariance_eval_affineGaussian
+
+/-- info: 'SpatialStatistics.affineGaussian_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.affineGaussian_eq
+
+/-- info: 'SpatialStatistics.IsPSDKernel.posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.posSemidef
+
+/-- info: 'SpatialStatistics.isPSDKernel_iff_exists_field' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_iff_exists_field
+
+/-- info: 'SpatialStatistics.measurePreserving_ofLp_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.measurePreserving_ofLp_kernelFamily
+
+/-- info: 'SpatialStatistics.kernelMatrix_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.kernelMatrix_posSemidef
+
+/-- info: 'SpatialStatistics.isProjectiveMeasureFamily_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isProjectiveMeasureFamily_kernelFamily
+
+/-- info: 'SpatialStatistics.covariance_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.covariance_kernelFamily
