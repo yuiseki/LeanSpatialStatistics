@@ -34,7 +34,7 @@ Original sources of the formalized statements:
   spheres, *Bernoulli* 19 (2013). Validity of covariance models with
   geodesic distance (cited in the model table, not formalized).
 
-Mathlib (v4.34.0) definitions reused: `ProbabilityTheory.covariance`,
+Mathlib (v4.35.0) definitions reused: `ProbabilityTheory.covariance`,
 `ProbabilityTheory.variance`, `variance_fun_sum`, `covariance_*`,
 `IndepFun.covariance_eq_zero`, `MeasureTheory.MemLp`, `integral_*`,
 `gaussianReal`, `Matrix.PosSemidef`, `Matrix.PosDef`, `PosDef.inv`,

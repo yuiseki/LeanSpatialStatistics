@@ -49,8 +49,8 @@ scripts/audit_axioms.sh
 `lake build` must finish with no errors and no warnings; it replays the
 axiom audit in `LeanSpatialStatistics/Axioms.lean`. Add each main theorem to
 the audit with `scripts/add_audit.py name...` and to `docs/COVERAGE.md`.
-Use the same Lean toolchain and Mathlib as the siblings (Lean `v4.34.0`,
-Mathlib `v4.34.0`).
+Use the same Lean toolchain and Mathlib as the siblings (Lean `v4.35.0`,
+Mathlib `v4.35.0`).
 
 ## Git
 

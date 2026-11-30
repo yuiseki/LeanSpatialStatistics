@@ -23,7 +23,7 @@ covariance `C` on a probability space:
   and satisfies it with `(2, 2)` (`isKolmogorovProcess_gaussianKernel`).
 
 Not proved here: the Kolmogorov–Chentsov theorem itself (a continuous, even
-Hölder, modification), which Mathlib v4.34.0 states the hypothesis for but
+Hölder, modification), which Mathlib v4.35.0 states the hypothesis for but
 does not yet prove; with exponents `(2, 2)` it would give continuous paths on
 the line only (`q > dim` is needed), and the higher Gaussian moments that give
 `(2k, 2k)` for every `k` are not formalized. All statements here concern

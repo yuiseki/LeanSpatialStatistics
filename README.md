@@ -54,7 +54,7 @@ Status, theorem tables and the textbook coverage ledger: `docs/COVERAGE.md`.
 Known limits: `docs/LIMITATIONS.md`. Plan: `docs/ROADMAP.md`. Sources:
 `docs/REFERENCE.md`.
 
-Sibling libraries (same Lean `v4.34.0` and Mathlib `v4.34.0`):
+Sibling libraries (same Lean `v4.35.0` and Mathlib `v4.35.0`):
 [LeanGeodesy](https://github.com/yuiseki/LeanGeodesy),
 [LeanGeospatial](https://github.com/yuiseki/LeanGeospatial),
 [LeanComputationalGeometry](https://github.com/yuiseki/LeanComputationalGeometry),
@@ -70,7 +70,7 @@ scripts/audit_axioms.sh
 
 ## Trust boundary
 
-Lean `v4.34.0`, Mathlib `v4.34.0`, and the axioms `propext`,
+Lean `v4.35.0`, Mathlib `v4.35.0`, and the axioms `propext`,
 `Classical.choice`, `Quot.sound`. No `sorry`, `admit`, project axioms or
 `native_decide`. Formalized statements are known mathematics unless the
 ledger says otherwise; statistical optimality theorems are statements about
