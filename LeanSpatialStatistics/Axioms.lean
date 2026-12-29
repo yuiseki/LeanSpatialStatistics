@@ -1164,3 +1164,39 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.Conditional.condIndepFun_car_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.Conditional.condIndepFun_car_iff
+
+/-- info: 'SpatialStatistics.IsPSDKernel.exists_feature_map' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsPSDKernel.exists_feature_map
+
+/-- info: 'SpatialStatistics.continuous_charFun_map_Lp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.continuous_charFun_map_Lp
+
+/-- info: 'SpatialStatistics.map_eq_gaussianReal_of_mem_closure' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.map_eq_gaussianReal_of_mem_closure
+
+/-- info: 'SpatialStatistics.orthonormal_noiseLp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.orthonormal_noiseLp
+
+/-- info: 'SpatialStatistics.map_eq_gaussianReal_of_mem_span' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.map_eq_gaussianReal_of_mem_span
+
+/-- info: 'SpatialStatistics.exists_isonormal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_isonormal
+
+/-- info: 'SpatialStatistics.exists_isGaussianProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_isGaussianProcess
+
+/-- info: 'SpatialStatistics.isPSDKernel_iff_exists_isGaussianProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_iff_exists_isGaussianProcess
+
+/-- info: 'SpatialStatistics.exists_isProjectiveLimit_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_isProjectiveLimit_kernelFamily

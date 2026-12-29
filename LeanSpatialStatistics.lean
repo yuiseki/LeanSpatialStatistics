@@ -33,3 +33,4 @@ import LeanSpatialStatistics.Kriging.Universal
 import LeanSpatialStatistics.Kriging.Projection
 import LeanSpatialStatistics.RandomField.ConditionalLaw
 import LeanSpatialStatistics.RandomField.Markov
+import LeanSpatialStatistics.RandomField.GaussianProcess

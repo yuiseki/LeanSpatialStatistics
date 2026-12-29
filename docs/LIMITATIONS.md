@@ -6,12 +6,12 @@
   constant data, empty bins, empty zones, constant predictor); that value is
   a convention and not the statistic. The theorems carry the nondegeneracy
   hypotheses explicitly (`MoranDefined`, `sumSq z ≠ 0`, `(binPairs B).Nonempty`).
-- **Finite-dimensional theory only.** Random fields are families of random
-  variables; nothing about sample paths or measurability in the location is
-  formalized. A PSD kernel is shown to be the covariance of a Gaussian vector
-  on every finite set of locations, and these laws are consistent, but the
-  projective limit (Kolmogorov extension, a field on all locations) is not
-  constructed.
+- **No sample paths.** Random fields are families of random variables;
+  nothing about sample paths or measurability in the location is formalized.
+  A PSD kernel is shown to be the covariance of a Gaussian process on the
+  whole index set (`exists_isGaussianProcess`), but no continuous or jointly
+  measurable version of it is constructed. Kolmogorov's extension theorem for
+  general (non-Gaussian) consistent laws is not proved.
 - **Kriging optimality** is optimality among linear predictors for the
   assumed covariance. It is not a statement about the correctness of that
   covariance for real data. For jointly Gaussian vectors with invertible

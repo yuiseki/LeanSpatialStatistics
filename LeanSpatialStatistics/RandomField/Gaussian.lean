@@ -20,14 +20,14 @@ Built on Mathlib's `stdGaussian` and `multivariateGaussian` (the latter is
 * `kernelFamily C I`: the centred Gaussian laws on `I → ℝ` for finite sets
   `I` of locations; restricting to a subset gives the law of the subset
   (`isProjectiveMeasureFamily_kernelFamily`). This is the consistency
-  hypothesis of Kolmogorov's extension theorem; the extension itself (a
-  measure on `S → ℝ`, i.e. a Gaussian random field on all of `S`) is not in
-  Mathlib and is not proved here. Neither is any regularity of sample paths
-  (continuous modifications).
+  hypothesis of Kolmogorov's extension theorem. The projective limit (a
+  measure on `S → ℝ`, i.e. a Gaussian random field on all of `S`) is
+  constructed in `RandomField/GaussianProcess.lean`, without that theorem. No
+  regularity of sample paths (continuous modifications) is proved.
 
 Conditional Gaussian distributions (and with them the identification of
-kriging with Gaussian process regression as a conditional expectation) are
-not in Mathlib and are not formalized here.
+kriging with Gaussian process regression as a conditional expectation) are in
+`RandomField/Conditional.lean` and `RandomField/ConditionalLaw.lean`.
 -/
 
 namespace SpatialStatistics

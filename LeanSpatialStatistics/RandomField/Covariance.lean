@@ -29,8 +29,8 @@ covariance functions are Mathlib's integral, `variance` and `covariance`.
   definite when `τ² > 0` (`posDef_add_nugget`), whatever `K`.
 
 A kernel being PSD does not by itself produce a random field with that
-covariance; that needs a construction (e.g. Kolmogorov extension for a
-Gaussian process), which is not formalized here.
+covariance; that needs a construction, which is given in
+`RandomField/GaussianProcess.lean` (a Gaussian process on any index set).
 -/
 
 namespace SpatialStatistics
