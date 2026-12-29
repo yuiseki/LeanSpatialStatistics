@@ -47,7 +47,7 @@ it does and does not guarantee.
   iff the precision matrix vanishes between them (GMRF, CAR).
 - Simple kriging as the orthogonal projection in `L²`: a best linear predictor
   always exists, and the kriging system is necessary and sufficient.
-- Universal kriging (unbiasedness, optimality, uniqueness); SAR/CAR/GMRF
+- Universal kriging (unbiasedness, optimality, existence, uniqueness); SAR/CAR/GMRF
   precision matrices; Tobler's first law as a model assumption, with
   counterexamples in both directions.
 - Point patterns: fixed-count CSR, the Poisson process on a window (independent

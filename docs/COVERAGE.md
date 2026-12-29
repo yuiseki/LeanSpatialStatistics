@@ -116,7 +116,8 @@ reused rather than redefined.
 | Ordinary kriging: MSE, optimality, uniqueness, existence, variogram form | `ok_mse`, `ok_optimal`, `ordinaryKriging_le`, `ordinaryKriging_unique`, `ordinaryKriging_solution_unique`, `ordinaryKriging_exists`, `ordinaryKriging_variogram_iff` | Complete |
 | Exactness without noise; failure with a nugget | `simpleKriging_exact`, `ordinaryKriging_exact`, `ordinaryKriging_not_exact_of_nugget` | Complete |
 | Kriging weights can be negative | `Examples.simpleKriging_negative_weight` | Counterexample |
-| Universal kriging: unbiased iff `Fᵀ w = f₀`; optimality and uniqueness of the bordered system | `universal_unbiased_iff`, `universalKriging_decomp`, `universalKriging_le`, `universalKriging_unique` | Partial (existence under full column rank not proved) |
+| Universal kriging: unbiased iff `Fᵀ w = f₀`; optimality and uniqueness of the bordered system | `universal_unbiased_iff`, `universalKriging_decomp`, `universalKriging_le`, `universalKriging_unique` | Complete |
+| Universal kriging: the bordered system has exactly one solution for positive definite `K` and full column rank; full column rank is necessary for solvability at every target | `exists_universalKriging`, `universalKriging_system_unique`, `exists_universalKriging_iff` | Complete |
 | Gaussian process regression = conditional expectation | `condExp_eq_linear`, `gain_eq_simpleKriging`, `covY_mulVec_gain` | Complete for invertible observation covariance (jointly Gaussian, measurable) |
 | Regular conditional law `X given Y = y ~ N(E X + G(y − E Y), Σxx − G Σyx)`, singular `Σyy` allowed; predictive law of one coordinate | `Conditional.exists_isGain`, `Conditional.IsGain.condDistrib_eq`, `Conditional.condDistrib_eq_gaussian`, `Conditional.IsGain.condDistrib_eval_eq` (`RandomField/ConditionalLaw.lean`) | Complete (Mathlib `condDistrib`) |
 | Simple kriging = orthogonal projection in `L²`; existence of a best linear predictor for singular `K`; normal equations necessary and sufficient; a.s. uniqueness of the predictor | `starProjection_eq_iff`, `exists_simpleKriging_weights`, `exists_sk_optimal`, `sk_optimal_iff`, `skError_ae_unique`, `norm_sub_starProjection_sq` (`Kriging/Projection.lean`) | Complete |
@@ -180,7 +181,7 @@ reused rather than redefined.
 | Source | Chapters | Coverage |
 | --- | --- | --- |
 | Cressie, *Statistics for Spatial Data* (rev. ed. 1993) | Ch. 2 (geostatistics: stationarity, variogram, estimation, models) | Partial: §2.3 stationarity, variogram properties, classical estimator; models surveyed only |
-| | Ch. 3 (kriging) | Partial: simple and ordinary kriging complete; universal kriging partial (unbiasedness, optimality, uniqueness); simple kriging as Gaussian conditional expectation complete; block and lognormal kriging not started |
+| | Ch. 3 (kriging) | Partial: simple, ordinary and universal kriging complete (known covariance); simple kriging as Gaussian conditional expectation complete; block and lognormal kriging not started |
 | | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means and variances complete; SAR/CAR precision and solution partial |
 | | Ch. 8 (point patterns) | Partial: fixed-count CSR mean count, hard-core packing bound, Poisson process on a window, K-function under CSR; other models and estimation not started |
 | Cressie & Wikle, *Statistics for Spatio-Temporal Data* (2011) | spatio-temporal covariance, dynamical models | Partial: separable and one non-separable space–time covariance; dynamical models not started |

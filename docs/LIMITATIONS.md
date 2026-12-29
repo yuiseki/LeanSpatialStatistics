@@ -17,8 +17,7 @@
   covariance for real data. For jointly Gaussian vectors with invertible
   observation covariance the simple-kriging predictor is the conditional
   expectation (`condExp_eq_linear`), and the regular conditional law is
-  identified also for a singular one (`IsGain.condDistrib_eq`). Universal kriging: existence of the
-  bordered solution under full column rank is not proved.
+  identified also for a singular one (`IsGain.condDistrib_eq`).
 - **Moran's I bounds** use a Rayleigh-quotient hypothesis; the identification
   of the best constant with an eigenvalue of `M W M` is not proved here.
   Randomization variances of I and C are exact; asymptotic normality and

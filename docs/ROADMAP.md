@@ -1,6 +1,6 @@
 # Roadmap
 
-Done since the first version of this file: universal kriging (partial),
+Done since the first version of this file: universal kriging,
 PSD kernel closure and Gaussian / exponential models, SAR/CAR precision,
 finite block averages, fixed-count point patterns, randomization theory,
 conditional Gaussian vectors (`RandomField/Conditional.lean`), their regular
@@ -20,5 +20,3 @@ Smallest next steps, in dependency order:
    bounds for Gaussian increments.
 3. **Continuous change of support** (needs measurability of the field in the
    location).
-4. **Universal kriging**: existence of the bordered solution under full column
-   rank.

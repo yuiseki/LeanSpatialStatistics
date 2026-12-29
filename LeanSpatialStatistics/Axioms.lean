@@ -1268,3 +1268,19 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.gearyC_perm_variance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.gearyC_perm_variance
+
+/-- info: 'SpatialStatistics.posDef_information' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.posDef_information
+
+/-- info: 'SpatialStatistics.exists_universalKriging' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_universalKriging
+
+/-- info: 'SpatialStatistics.universalKriging_system_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.universalKriging_system_unique
+
+/-- info: 'SpatialStatistics.exists_universalKriging_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_universalKriging_iff
