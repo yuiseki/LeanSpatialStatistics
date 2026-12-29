@@ -32,6 +32,7 @@ reused rather than redefined.
 | Geary numerator = 2 × Laplacian form; Laplacian PSD; kernel = constants on a connected graph | `gearyNum_eq_laplacian`, `laplacian_posSemidef`, `laplacian_mulVec_const`, `eq_of_laplacian_quadForm_eq_zero` | Complete |
 | Mean of `C` under random permutation: `1` | `gearyC_perm_mean` | Complete |
 | `C = ((n−1)/n)(1 − I)` for symmetric weights with equal row sums | `gearyC_eq_moranI` | Complete (only under that condition) |
+| Cliff–Ord randomization second moment and variance of `I`, variance of `C` (`n ≥ 4`, zero diagonal, weights not necessarily symmetric) | `exists_momentValues`, `sum_weight_pairs`, `moranI_perm_sq_mean`, `moranI_perm_variance`, `gearyC_perm_variance` (`Autocorrelation/Randomization.lean`) | Complete; asymptotic normality Not Started |
 | Local Moran, sum `= S₀ I` (normalisation `m₂ = Σc²/n`) | `localMoran`, `sum_localMoran` | Complete |
 | Getis–Ord `Gᵢ`, `Gᵢ*`: scale invariant, not translation invariant | `getisOrdG_smul`, `getisOrdGStar_smul`, `getisOrdGStar_not_translation_invariant` | Complete / Counterexample |
 | Significance of local statistics, multiple testing | — | Not Started |
@@ -143,7 +144,7 @@ reused rather than redefined.
 
 | Topic | Status |
 | --- | --- |
-| Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Partial: fixed-count CSR (binomial process) and its intensity in §10; Poisson process, moment measures and K-function Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
+| Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Partial: fixed-count CSR, the Poisson process on a window, its moment measures and K-function in §10; general random counting measures Not Started |
 | SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence in the next row |
 | Conditional independence given the rest ⟺ zero precision block (Gaussian vectors with positive definite covariance); pairwise Markov property; CAR models | Complete: `Conditional.condIndepFun_iff_precision_eq_zero`, `Conditional.condIndepFun_pair_iff_precision_eq_zero`, `Conditional.condIndepFun_car_iff` (`RandomField/Markov.lean`) |
 | Space–time covariance: separable models PSD; a non-separable valid model | Complete: `separable_psd`, `nonseparable_gaussian_psd`, `nonseparable_gaussian_not_separable` |
@@ -169,7 +170,10 @@ reused rather than redefined.
 | Uniform points in a window, mean count `n μ(A ∩ W)/μ(W)` | `PointProcess.uniformPoints`, `PointProcess.count_eq_sum`, `PointProcess.integral_count` | Complete |
 | Hard-core packing bound | `PointProcess.MinSep`, `PointProcess.card_mul_le_of_minSep` | Complete |
 | Hard-core generator: sequential inhibition keeps `r`-separated candidates; sound, subset of the candidates, maximal (rejected candidates within `r` of a kept point), valid for every sample | `PointProcess.thin`, `PointProcess.pairwise_thin`, `PointProcess.minSep_thin`, `PointProcess.thin_subset`, `PointProcess.thin_maximal`, `PointProcess.card_mul_le_thin`, `PointProcess.thin_valid_every_sample` (`PointProcess/HardCore.lean`) | Partial: deterministic guarantees Complete; the law of the thinned configuration (intensity, pair correlation) not computed |
-| Poisson point process, K-function, nearest-neighbour distribution, marks | — | Not Started |
+| Poisson process on a window: Poisson counts, independence in disjoint sets, characteristic functional | `Poisson.poissonProcess`, `Poisson.integral_exp_sum`, `Poisson.map_count`, `Poisson.iIndepFun_count`, `Poisson.map_count_windowProcess` (`PointProcess/Poisson.lean`) | Complete (finite intensity measure; not on all of `ℝⁿ`) |
+| Campbell's formula, first and second order (moment measures) | `Poisson.lintegral_sum`, `Poisson.lintegral_pairSum`, `Poisson.lintegral_sum_windowProcess`, `Poisson.lintegral_pairSum_windowProcess` | Complete for the Poisson process |
+| Ripley's K under CSR: volume of a ball, `π s²` in the plane (minus sampling) | `Poisson.ripleyK`, `Poisson.ripleyK_windowProcess`, `Poisson.ripleyK_plane` | Complete; estimators and other edge corrections not started |
+| Nearest-neighbour distribution, marks, inhomogeneous K, Cox and cluster processes | — | Not Started |
 
 ## 8. Textbooks
 
@@ -177,9 +181,9 @@ reused rather than redefined.
 | --- | --- | --- |
 | Cressie, *Statistics for Spatial Data* (rev. ed. 1993) | Ch. 2 (geostatistics: stationarity, variogram, estimation, models) | Partial: §2.3 stationarity, variogram properties, classical estimator; models surveyed only |
 | | Ch. 3 (kriging) | Partial: simple and ordinary kriging complete; universal kriging partial (unbiasedness, optimality, uniqueness); simple kriging as Gaussian conditional expectation complete; block and lognormal kriging not started |
-| | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means complete; SAR/CAR precision and solution partial; randomization variances not started |
-| | Ch. 8 (point patterns) | Partial: fixed-count CSR mean count, hard-core packing bound; Poisson process and K-function not started |
+| | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means and variances complete; SAR/CAR precision and solution partial |
+| | Ch. 8 (point patterns) | Partial: fixed-count CSR mean count, hard-core packing bound, Poisson process on a window, K-function under CSR; other models and estimation not started |
 | Cressie & Wikle, *Statistics for Spatio-Temporal Data* (2011) | spatio-temporal covariance, dynamical models | Partial: separable and one non-separable space–time covariance; dynamical models not started |
-| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Partial: CSR conditional on the count (mean count); K-function and nearest-neighbour distances not started |
+| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Partial: CSR conditional on the count and as a Poisson process, K-function under CSR; nearest-neighbour distances not started |
 | Baddeley, Rubak, Turner, *Spatial Point Patterns* (2015) | windows, intensity, K, edge correction | Not Started (data types only) |
 | Chilès & Delfiner, *Geostatistics* (2nd ed. 2012) | variogram (conditional negative definiteness), kriging, change of support | Partial: CND, simple/ordinary kriging, nugget and exactness; change of support on finite blocks; continuous blocks not started |

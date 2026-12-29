@@ -15,7 +15,8 @@ it does and does not guarantee.
 - Spatial weights and the spatial lag; Moran's I (invariances, quadratic
   form, bounds, a counterexample to `I ∈ [−1, 1]`, mean `−1/(n−1)` under the
   random permutation model); Geary's C (invariances, Laplacian form, mean `1`,
-  relation to Moran's I); local Moran and Getis–Ord.
+  relation to Moran's I); Cliff–Ord randomization variances of both; local
+  Moran and Getis–Ord.
 - Random fields: covariance kernels are positive semidefinite, Cauchy–Schwarz,
   observation noise and nuggets; the semivariogram, its conditional negative
   definiteness, strict / second-order / intrinsic stationarity with a
@@ -35,8 +36,8 @@ it does and does not guarantee.
 - PSD kernels: closure under sums, products, limits and pullbacks; Gaussian,
   exponential (on `ℝ` and in `ℓ¹`), periodic and space–time models; distance
   decay does not imply PSD. Finite-dimensional Gaussian fields `μ + Lε`,
-  PSD kernels as exactly the covariances of finite families, consistency of
-  the finite-dimensional laws.
+  PSD kernels as exactly the covariances of Gaussian processes on any index
+  set, consistency of the finite-dimensional laws.
 - Conditioning: for jointly Gaussian vectors with invertible observation
   covariance, the residual is independent of the observations, its
   covariance is the Schur complement, and the conditional expectation is the
@@ -49,7 +50,8 @@ it does and does not guarantee.
 - Universal kriging (unbiasedness, optimality, uniqueness); SAR/CAR/GMRF
   precision matrices; Tobler's first law as a model assumption, with
   counterexamples in both directions.
-- Point patterns: fixed-count CSR, hard-core packing, covering and
+- Point patterns: fixed-count CSR, the Poisson process on a window (independent
+  Poisson counts, Campbell's formulas, `K(s) = πs²`), hard-core packing, covering and
   separation bounds.
 - Constrained domain randomization: deterministic, compositional and almost
   sure validity preservation; nonconstant generator versus nondegenerate law

@@ -1200,3 +1200,71 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.exists_isProjectiveLimit_kernelFamily' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.exists_isProjectiveLimit_kernelFamily
+
+/-- info: 'SpatialStatistics.Poisson.lintegral_mul_poissonMeasure' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.lintegral_mul_poissonMeasure
+
+/-- info: 'SpatialStatistics.Poisson.integral_exp_sum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.integral_exp_sum
+
+/-- info: 'SpatialStatistics.Poisson.map_count' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.map_count
+
+/-- info: 'SpatialStatistics.Poisson.iIndepFun_count' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.iIndepFun_count
+
+/-- info: 'SpatialStatistics.Poisson.lintegral_sum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.lintegral_sum
+
+/-- info: 'SpatialStatistics.Poisson.lintegral_pairSum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.lintegral_pairSum
+
+/-- info: 'SpatialStatistics.Poisson.map_count_windowProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.map_count_windowProcess
+
+/-- info: 'SpatialStatistics.Poisson.lintegral_sum_windowProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.lintegral_sum_windowProcess
+
+/-- info: 'SpatialStatistics.Poisson.lintegral_pairSum_windowProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.lintegral_pairSum_windowProcess
+
+/-- info: 'SpatialStatistics.Poisson.ripleyK_windowProcess' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.ripleyK_windowProcess
+
+/-- info: 'SpatialStatistics.Poisson.ripleyK_plane' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Poisson.ripleyK_plane
+
+/-- info: 'SpatialStatistics.sum_perm_fresh' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_perm_fresh
+
+/-- info: 'SpatialStatistics.exists_momentValues' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_momentValues
+
+/-- info: 'SpatialStatistics.sum_weight_pairs' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_weight_pairs
+
+/-- info: 'SpatialStatistics.moranI_perm_sq_mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_perm_sq_mean
+
+/-- info: 'SpatialStatistics.moranI_perm_variance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.moranI_perm_variance
+
+/-- info: 'SpatialStatistics.gearyC_perm_variance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.gearyC_perm_variance

@@ -21,14 +21,17 @@
   bordered solution under full column rank is not proved.
 - **Moran's I bounds** use a Rayleigh-quotient hypothesis; the identification
   of the best constant with an eigenvalue of `M W M` is not proved here.
-  Randomization variances of I and C, and significance testing, are absent.
+  Randomization variances of I and C are exact; asymptotic normality and
+  significance testing are absent.
 - **Stationarity.** Second-order stationarity not implying strict
   stationarity, isotropy versus anisotropy examples, and invariance under
   rotations of the sphere are not formalized. Gaussian and exponential (on
   `ℝ`, `ℓ¹`) models are proved PSD; the spherical, Matérn and Euclidean
   exponential models on `ℝⁿ` (`n ≥ 2`) are recorded from the literature only.
-- **Point processes**: only a fixed number of uniform points and hard-core
-  bounds; no Poisson process or K-function. **SAR/CAR/GMRF**: precision
+- **Point processes**: a fixed number of uniform points, hard-core bounds, and
+  the Poisson process with a finite intensity measure (a window). The K-function
+  is computed for that model by minus sampling; no estimator, no process on
+  all of `ℝⁿ`, no clustering models. **SAR/CAR/GMRF**: precision
   matrices, solutions and the pairwise and setwise Markov properties given
   *all* other units; the global Markov property for separating sets of a graph
   is not stated. **Change of

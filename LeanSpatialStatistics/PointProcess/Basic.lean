@@ -13,8 +13,7 @@ window.
   measure is `n/μ(W)` times `μ` on `W`. This is complete spatial randomness
   *conditional on the number of points*; the Poisson point process (random
   count, independent counts in disjoint sets) and Ripley's `K(r) = πr²` for
-  it are not formalized here (Mathlib has the Poisson distribution on `ℕ`,
-  not Poisson point processes).
+  it are in `PointProcess/Poisson.lean`.
 * **Hard-core configurations** (minimum separation `r`, as produced by
   Poisson disk sampling): in a normed space with an additive Haar measure,
   a configuration with separation `r` inside `W` has at most
