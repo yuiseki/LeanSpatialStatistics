@@ -30,3 +30,6 @@ import LeanSpatialStatistics.SpatialRegression.SAR
 import LeanSpatialStatistics.RandomField.SpaceTime
 import LeanSpatialStatistics.RandomField.Block
 import LeanSpatialStatistics.Kriging.Universal
+import LeanSpatialStatistics.Kriging.Projection
+import LeanSpatialStatistics.RandomField.ConditionalLaw
+import LeanSpatialStatistics.RandomField.Markov

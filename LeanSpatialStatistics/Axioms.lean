@@ -1076,3 +1076,91 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.PointProcess.thin_valid_every_sample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.PointProcess.thin_valid_every_sample
+
+/-- info: 'SpatialStatistics.inner_centredLp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.inner_centredLp
+
+/-- info: 'SpatialStatistics.starProjection_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.starProjection_eq_iff
+
+/-- info: 'SpatialStatistics.exists_simpleKriging_weights' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_simpleKriging_weights
+
+/-- info: 'SpatialStatistics.exists_sk_optimal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_sk_optimal
+
+/-- info: 'SpatialStatistics.sk_optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sk_optimal_iff
+
+/-- info: 'SpatialStatistics.skError_ae_unique' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.skError_ae_unique
+
+/-- info: 'SpatialStatistics.norm_sub_starProjection_sq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.norm_sub_starProjection_sq
+
+/-- info: 'SpatialStatistics.Conditional.condDistrib_add_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condDistrib_add_eq
+
+/-- info: 'SpatialStatistics.Conditional.map_toLp_eq_multivariateGaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.map_toLp_eq_multivariateGaussian
+
+/-- info: 'SpatialStatistics.Conditional.isGain_gain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.isGain_gain
+
+/-- info: 'SpatialStatistics.Conditional.exists_isGain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.exists_isGain
+
+/-- info: 'SpatialStatistics.Conditional.IsGain.covariance_resid' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.IsGain.covariance_resid
+
+/-- info: 'SpatialStatistics.Conditional.IsGain.indepFun' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.IsGain.indepFun
+
+/-- info: 'SpatialStatistics.Conditional.IsGain.condDistrib_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.IsGain.condDistrib_eq
+
+/-- info: 'SpatialStatistics.Conditional.condDistrib_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condDistrib_eq_gaussian
+
+/-- info: 'SpatialStatistics.Conditional.IsGain.condDistrib_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.IsGain.condDistrib_eval_eq
+
+/-- info: 'SpatialStatistics.Conditional.condIndepFun_add_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condIndepFun_add_iff
+
+/-- info: 'SpatialStatistics.Conditional.toBlocks₁₁_inv' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.toBlocks₁₁_inv
+
+/-- info: 'SpatialStatistics.Conditional.toBlocks₁₂_inv_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.toBlocks₁₂_inv_eq_zero_iff
+
+/-- info: 'SpatialStatistics.Conditional.condIndepFun_iff_precision_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condIndepFun_iff_precision_eq_zero
+
+/-- info: 'SpatialStatistics.Conditional.condIndepFun_pair_iff_precision_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condIndepFun_pair_iff_precision_eq_zero
+
+/-- info: 'SpatialStatistics.Conditional.condIndepFun_car_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.Conditional.condIndepFun_car_iff

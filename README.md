@@ -40,7 +40,12 @@ it does and does not guarantee.
 - Conditioning: for jointly Gaussian vectors with invertible observation
   covariance, the residual is independent of the observations, its
   covariance is the Schur complement, and the conditional expectation is the
-  simple-kriging predictor (Gaussian process regression = simple kriging).
+  simple-kriging predictor (Gaussian process regression = simple kriging);
+  the regular conditional law is identified, also for a singular observation
+  covariance. Two groups of units are conditionally independent given the rest
+  iff the precision matrix vanishes between them (GMRF, CAR).
+- Simple kriging as the orthogonal projection in `L²`: a best linear predictor
+  always exists, and the kriging system is necessary and sufficient.
 - Universal kriging (unbiasedness, optimality, uniqueness); SAR/CAR/GMRF
   precision matrices; Tobler's first law as a model assumption, with
   counterexamples in both directions.

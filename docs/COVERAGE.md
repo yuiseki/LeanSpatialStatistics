@@ -73,7 +73,7 @@ reused rather than redefined.
 | Consistency of finite-dimensional Gaussian laws (marginalisation) | `isProjectiveMeasureFamily_kernelFamily`, `covariance_kernelFamily` | Complete |
 | Kolmogorov extension to a field on all of `S` | — | Blocked (not in Mathlib v4.35.0) |
 | Sample path regularity, continuous modifications | `integral_sq_increment`, `tendsto_integral_sq_increment`, `measureReal_ge_le`, `tendsto_measureReal_ge`, `isKolmogorovProcess_two`, `integral_sq_increment_le_gaussian`, `isKolmogorovProcess_gaussianKernel` (`RandomField/Regularity.lean`) | Partial: mean-square increment formula, mean-square continuity and continuity in probability from continuous covariance and mean, Mathlib's Kolmogorov condition from mean-square Hölder bounds (exponents `(2, q)`), Gaussian covariance gives `(2, 2)` Complete; higher Gaussian moments (`(2k, 2k)`), the Kolmogorov–Chentsov theorem (not in Mathlib v4.35.0), sample-path continuity, Hölder and differentiability Not Started. Finite-grid statements and sample-path statements are kept apart: nothing here is about paths |
-| Conditional Gaussian distribution, GP regression = kriging as conditional expectation | `covariance_residual_obs`, `covariance_residual`, `schur_posSemidef`, `schur_of_block`, `indepFun_residual_obs`, `condExp_eq_linear`, `gain_eq_simpleKriging` (`RandomField/Conditional.lean`) | Partial: for invertible `Σyy` and measurable vectors, residual uncorrelated with and (Gaussian) independent of the observations, residual covariance = Schur complement (PSD), `E[X | σ(Y)]` = linear predictor = simple kriging Complete; the regular conditional law (`condDistrib`) and singular `Σyy` Not Started. Unblocked by Mathlib's `HasGaussianLaw.indepFun_of_covariance_eval` |
+| Conditional Gaussian distribution, GP regression = kriging as conditional expectation | `covariance_residual_obs`, `covariance_residual`, `schur_posSemidef`, `schur_of_block`, `indepFun_residual_obs`, `condExp_eq_linear`, `gain_eq_simpleKriging` (`RandomField/Conditional.lean`) | Complete: for invertible `Σyy` and measurable vectors, residual uncorrelated with and (Gaussian) independent of the observations, residual covariance = Schur complement (PSD), `E[X | σ(Y)]` = linear predictor = simple kriging. The regular conditional law and singular `Σyy` are in `RandomField/ConditionalLaw.lean` (§4) |
 
 ### Covariance and variogram models
 
@@ -116,8 +116,9 @@ reused rather than redefined.
 | Exactness without noise; failure with a nugget | `simpleKriging_exact`, `ordinaryKriging_exact`, `ordinaryKriging_not_exact_of_nugget` | Complete |
 | Kriging weights can be negative | `Examples.simpleKriging_negative_weight` | Counterexample |
 | Universal kriging: unbiased iff `Fᵀ w = f₀`; optimality and uniqueness of the bordered system | `universal_unbiased_iff`, `universalKriging_decomp`, `universalKriging_le`, `universalKriging_unique` | Partial (existence under full column rank not proved) |
-| Gaussian process regression = conditional expectation | `condExp_eq_linear`, `gain_eq_simpleKriging`, `covY_mulVec_gain` | Complete for invertible observation covariance (jointly Gaussian, measurable); singular case Not Started |
-| Relation to L² orthogonal projection | `skError_orthogonal` (orthogonality only) | Partial |
+| Gaussian process regression = conditional expectation | `condExp_eq_linear`, `gain_eq_simpleKriging`, `covY_mulVec_gain` | Complete for invertible observation covariance (jointly Gaussian, measurable) |
+| Regular conditional law `X given Y = y ~ N(E X + G(y − E Y), Σxx − G Σyx)`, singular `Σyy` allowed; predictive law of one coordinate | `Conditional.exists_isGain`, `Conditional.IsGain.condDistrib_eq`, `Conditional.condDistrib_eq_gaussian`, `Conditional.IsGain.condDistrib_eval_eq` (`RandomField/ConditionalLaw.lean`) | Complete (Mathlib `condDistrib`) |
+| Simple kriging = orthogonal projection in `L²`; existence of a best linear predictor for singular `K`; normal equations necessary and sufficient; a.s. uniqueness of the predictor | `starProjection_eq_iff`, `exists_simpleKriging_weights`, `exists_sk_optimal`, `sk_optimal_iff`, `skError_ae_unique`, `norm_sub_starProjection_sq` (`Kriging/Projection.lean`) | Complete |
 
 ## 5. Sampling and identifiability
 
@@ -143,7 +144,8 @@ reused rather than redefined.
 | Topic | Status |
 | --- | --- |
 | Point process as random counting measure, intensity, moment measures, Poisson process, CSR, K-function | Partial: fixed-count CSR (binomial process) and its intensity in §10; Poisson process, moment measures and K-function Not Started (Mathlib has `poissonMeasure` on `ℕ`, not a Poisson point process) |
-| SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence ↔ zero precision entries Not Started (formerly Blocked; the conditional Gaussian tools of `RandomField/Conditional.lean` now exist) |
+| SAR, CAR, GMRF, precision matrices | Partial: `precision_posDef`, `covariance_of_precision`, `exists_gmrf`, `sar_solution`, `sar_covariance_posSemidef`, `laplacian_add_nugget_posDef`; conditional independence in the next row |
+| Conditional independence given the rest ⟺ zero precision block (Gaussian vectors with positive definite covariance); pairwise Markov property; CAR models | Complete: `Conditional.condIndepFun_iff_precision_eq_zero`, `Conditional.condIndepFun_pair_iff_precision_eq_zero`, `Conditional.condIndepFun_car_iff` (`RandomField/Markov.lean`) |
 | Space–time covariance: separable models PSD; a non-separable valid model | Complete: `separable_psd`, `nonseparable_gaussian_psd`, `nonseparable_gaussian_not_separable` |
 
 ## 9. Constrained domain randomization (`Randomization/Basic.lean`)
