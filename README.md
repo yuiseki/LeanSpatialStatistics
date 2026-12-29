@@ -34,7 +34,8 @@ it does and does not guarantee.
 - Aggregation: totals and weighted means; MAUP and ecological-fallacy
   counterexamples; block averages of a field on finite blocks.
 - PSD kernels: closure under sums, products, limits and pullbacks; Gaussian,
-  exponential (on `ℝ` and in `ℓ¹`), periodic and space–time models; distance
+  exponential, powered exponential and Cauchy models with the Euclidean norm in
+  every dimension (Schoenberg's theorem), periodic and space–time models; distance
   decay does not imply PSD. Finite-dimensional Gaussian fields `μ + Lε`,
   PSD kernels as exactly the covariances of Gaussian processes on any index
   set, consistency of the finite-dimensional laws.

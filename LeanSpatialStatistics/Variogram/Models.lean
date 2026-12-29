@@ -18,8 +18,9 @@ are CND (`semivariogram_cnd`); here the analytic side:
   (`linear_variogram_not_stationary`). So conditional negative definiteness
   does not turn a variogram into a stationary covariance.
 
-The spherical, Matérn and Euclidean-norm exponential models (on `ℝⁿ`,
-`n ≥ 2`) are not formalized; their validity conditions are recorded in
+The exponential model with the Euclidean norm is in
+`Variogram/Schoenberg.lean`. The spherical and Matérn models are not
+formalized; their validity conditions are recorded in
 `docs/COVERAGE.md` from the literature.
 -/
 

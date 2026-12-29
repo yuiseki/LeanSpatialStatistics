@@ -36,3 +36,4 @@ import LeanSpatialStatistics.RandomField.Markov
 import LeanSpatialStatistics.RandomField.GaussianProcess
 import LeanSpatialStatistics.PointProcess.Poisson
 import LeanSpatialStatistics.Autocorrelation.Randomization
+import LeanSpatialStatistics.Variogram.Schoenberg

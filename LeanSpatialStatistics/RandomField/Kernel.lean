@@ -207,8 +207,8 @@ theorem isPSDKernel_exp_abs : IsPSDKernel (fun s t : ℝ => Real.exp (-|s - t|))
   · rw [min_eq_right hij, abs_of_nonneg (sub_nonneg.mpr hij)]; ring
 
 /-- **The `ℓ¹` exponential kernel on `ℝⁿ`**, `exp(−Σₖ |xₖ − yₖ|)`, a product of
-one-dimensional exponential kernels. (PSD of the Euclidean `exp(−‖x − y‖)` on
-`ℝⁿ` for `n ≥ 2` is not proved here.) -/
+one-dimensional exponential kernels. (For the Euclidean
+`exp(−‖x − y‖)` see `isPSDKernel_exp_norm` in `Variogram/Schoenberg.lean`.) -/
 theorem isPSDKernel_exp_l1 (n : ℕ) :
     IsPSDKernel (fun x y : Fin n → ℝ => Real.exp (-∑ k, |x k - y k|)) := by
   induction n with

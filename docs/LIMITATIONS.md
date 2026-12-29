@@ -24,9 +24,10 @@
   significance testing are absent.
 - **Stationarity.** Second-order stationarity not implying strict
   stationarity, isotropy versus anisotropy examples, and invariance under
-  rotations of the sphere are not formalized. Gaussian and exponential (on
-  `ℝ`, `ℓ¹`) models are proved PSD; the spherical, Matérn and Euclidean
-  exponential models on `ℝⁿ` (`n ≥ 2`) are recorded from the literature only.
+  rotations of the sphere are not formalized. Gaussian, exponential,
+  powered exponential and generalized Cauchy models are proved PSD in every
+  dimension; the spherical and Matérn models are recorded from the literature
+  only.
 - **Point processes**: a fixed number of uniform points, hard-core bounds, and
   the Poisson process with a finite intensity measure (a window). The K-function
   is computed for that model by minus sampling; no estimator, no process on

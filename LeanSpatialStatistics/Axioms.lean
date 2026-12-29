@@ -1284,3 +1284,47 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.exists_universalKriging_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.exists_universalKriging_iff
+
+/-- info: 'SpatialStatistics.IsCNDKernel.psd_base' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsCNDKernel.psd_base
+
+/-- info: 'SpatialStatistics.isCNDKernel_iff_exp_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isCNDKernel_iff_exp_psd
+
+/-- info: 'SpatialStatistics.isPSDKernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_integral
+
+/-- info: 'SpatialStatistics.isCNDKernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isCNDKernel_integral
+
+/-- info: 'SpatialStatistics.integral_bernsteinFn' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.integral_bernsteinFn
+
+/-- info: 'SpatialStatistics.IsCNDKernel.rpow' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsCNDKernel.rpow
+
+/-- info: 'SpatialStatistics.IsCNDKernel.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.IsCNDKernel.cauchy
+
+/-- info: 'SpatialStatistics.isCNDKernel_norm_rpow' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isCNDKernel_norm_rpow
+
+/-- info: 'SpatialStatistics.isPSDKernel_exp_norm_rpow' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_exp_norm_rpow
+
+/-- info: 'SpatialStatistics.isPSDKernel_exp_norm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_exp_norm
+
+/-- info: 'SpatialStatistics.isPSDKernel_cauchy_norm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.isPSDKernel_cauchy_norm

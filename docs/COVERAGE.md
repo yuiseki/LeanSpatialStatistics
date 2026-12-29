@@ -83,7 +83,11 @@ reused rather than redefined.
 | Constant | covariance, PSD not PD | any set | `constKernel_isPSDKernel` (Complete) |
 | White noise / nugget | covariance, PSD | any set | `whiteNoise_isPSDKernel` (Complete) |
 | Gaussian `exp(−‖x − y‖²)` | covariance | every real inner product space, anisotropic versions | `isPSDKernel_gaussian`, `isPSDKernel_gaussian_comp` (Complete) |
-| Exponential `exp(−|x − y|)` | covariance | `ℝ`; `ℓ¹` version on `ℝⁿ` | `isPSDKernel_exp_abs`, `isPSDKernel_exp_l1` (Complete); Euclidean-norm version on `ℝⁿ`, `n ≥ 2`: Not Started |
+| Exponential `exp(−|x − y|)` | covariance | `ℝ`; `ℓ¹` version on `ℝⁿ` | `isPSDKernel_exp_abs`, `isPSDKernel_exp_l1`; Euclidean norm in every dimension: `isPSDKernel_exp_norm` (Complete) |
+| Powered exponential `exp(−a‖x − y‖^β)`, `0 < β ≤ 2` | covariance | every real inner product space | `isPSDKernel_exp_norm_rpow` (Complete; failure for `β > 2` Not Started) |
+| Generalized Cauchy, rational quadratic `(1 + a‖x − y‖^β)^{−p}` | covariance | every real inner product space | `isPSDKernel_cauchy_norm` (Complete) |
+| Power variogram `‖x − y‖^β`, `0 < β ≤ 2` | variogram | every real inner product space | `isCNDKernel_norm_rpow` (Complete) |
+| Schoenberg: `γ` CND iff `exp(−tγ)` PSD for all `t ≥ 0`; powers `γ^α`, `0 < α ≤ 1`; mixtures | — | any set | `isCNDKernel_iff_exp_psd`, `IsCNDKernel.rpow`, `IsCNDKernel.cauchy`, `isPSDKernel_integral` (Complete) |
 | Linear variogram `|h|` | variogram only | `ℝ` | `isCNDKernel_abs`, `abs_not_psd`, `linear_variogram_not_stationary` (Complete, Counterexample) |
 | Spherical | covariance | `ℝᵈ`, `d ≤ 3` only | Not Started |
 | Matérn `ν` | covariance | `ℝᵈ` all `d`; sphere with geodesic distance only `ν ≤ 1/2` | Not Started (needs Bessel functions) |

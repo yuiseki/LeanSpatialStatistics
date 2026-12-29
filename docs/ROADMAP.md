@@ -8,14 +8,15 @@ conditional law (`RandomField/ConditionalLaw.lean`), conditional independence
 and zero precision entries (`RandomField/Markov.lean`), simple kriging as an
 `L²` projection (`Kriging/Projection.lean`), the Gaussian process on all locations
 (`RandomField/GaussianProcess.lean`), the Poisson process on a window with
-Campbell's formulas and `K(s) = πs²` (`PointProcess/Poisson.lean`), and the
-Cliff–Ord randomization variances (`Autocorrelation/Randomization.lean`).
+Campbell's formulas and `K(s) = πs²` (`PointProcess/Poisson.lean`), the
+Cliff–Ord randomization variances (`Autocorrelation/Randomization.lean`), and
+Schoenberg's theorem with the Euclidean exponential, powered exponential,
+Cauchy and power models (`Variogram/Schoenberg.lean`).
 
 Smallest next steps, in dependency order:
 
-1. **Covariance models**: the exponential kernel with the Euclidean norm on
-   `ℝⁿ` (as a mixture of Gaussian kernels), Wendland and spherical models,
-   half-integer Matérn models from their closed forms.
+1. **Covariance models**: Wendland and spherical models, Matérn models
+   (half-integer orders from their closed forms).
 2. **Sample path regularity**: Mathlib's `IsKolmogorovProcess` and moment
    bounds for Gaussian increments.
 3. **Continuous change of support** (needs measurability of the field in the
