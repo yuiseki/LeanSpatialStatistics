@@ -37,3 +37,10 @@ import LeanSpatialStatistics.RandomField.GaussianProcess
 import LeanSpatialStatistics.PointProcess.Poisson
 import LeanSpatialStatistics.Autocorrelation.Randomization
 import LeanSpatialStatistics.Variogram.Schoenberg
+import LeanSpatialStatistics.Centre.Mean
+import LeanSpatialStatistics.Centre.Median
+import LeanSpatialStatistics.Clustering.KMeans
+import LeanSpatialStatistics.Clustering.DBSCAN
+import LeanSpatialStatistics.Dispersion.Ellipse
+import LeanSpatialStatistics.Direction.Mean
+import LeanSpatialStatistics.PointProcess.NearestNeighbour

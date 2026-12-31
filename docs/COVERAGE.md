@@ -178,6 +178,12 @@ reused rather than redefined.
 | Poisson process on a window: Poisson counts, independence in disjoint sets, characteristic functional | `Poisson.poissonProcess`, `Poisson.integral_exp_sum`, `Poisson.map_count`, `Poisson.iIndepFun_count`, `Poisson.map_count_windowProcess` (`PointProcess/Poisson.lean`) | Complete (finite intensity measure; not on all of `ℝⁿ`) |
 | Campbell's formula, first and second order (moment measures) | `Poisson.lintegral_sum`, `Poisson.lintegral_pairSum`, `Poisson.lintegral_sum_windowProcess`, `Poisson.lintegral_pairSum_windowProcess` | Complete for the Poisson process |
 | Ripley's K under CSR: volume of a ball, `π s²` in the plane (minus sampling) | `Poisson.ripleyK`, `Poisson.ripleyK_windowProcess`, `Poisson.ripleyK_plane` | Complete; estimators and other edge corrections not started |
+| Distance to the nearest point under CSR: empty disks, mean, variance, the constant 0.26136 | `count_ball_eq_zero`, `mean_distance`, `mean_sq_distance`, `variance_distance`, `clark_evans_constant` | Complete for a disk inside the window; edge effects and the dependence between points not covered |
+| Mean centre and median centre; Weiszfeld's iteration | `sum_sq_dist_eq`, `meanCentre_le`, `eq_meanCentre_of_le`, `exists_medianCentre`, `travel_weiszfeld_le`, `travel_weiszfeld_lt`, `weiszfeld_eq_self_iff`, `weiszfeld_cancel`, `weights_matter` | Convergence of the iterates and iterates that hit a point not covered |
+| Standard deviational ellipse: directions of largest and smallest spread | `spread_ellipseAngle`, `spread_ellipseAngle_add`, `cross_axis_le`, `spread_of_uncorrelated` | Complete for the angle and the order of the axes |
+| Mean direction and circular variance | `sum_cos_sub_le`, `sum_cos_sub_meanDirection`, `sum_cos_sub_opposite`, `circularVariance_mem`, `circularVariance_eq_zero_iff`, `resultant_add_const` | Complete; distributions on the circle not started |
+| k-means (Lloyd) | `inertia_assign_le`, `inertia_recentre_le`, `inertia_lloyd_le`, `exists_inertia_stable`, `kmeans_local` | The sum settles; that the division itself settles, and how fast, not covered |
+| Density-based clusters (DBSCAN) | `linked_equivalence`, `cluster_eq_of_linked`, `disjoint_core_of_not_linked`, `cluster_closed`, `cluster_subset_of_closed`, `border_in_two_clusters` | The clusters, not a program that finds them |
 | Nearest-neighbour distribution, marks, inhomogeneous K, Cox and cluster processes | — | Not Started |
 
 ## 8. Textbooks
@@ -189,6 +195,6 @@ reused rather than redefined.
 | | Ch. 6–7 (lattice models and data) | Partial: Moran, Geary, randomization means and variances complete; SAR/CAR precision and solution partial |
 | | Ch. 8 (point patterns) | Partial: fixed-count CSR mean count, hard-core packing bound, Poisson process on a window, K-function under CSR; other models and estimation not started |
 | Cressie & Wikle, *Statistics for Spatio-Temporal Data* (2011) | spatio-temporal covariance, dynamical models | Partial: separable and one non-separable space–time covariance; dynamical models not started |
-| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Partial: CSR conditional on the count and as a Poisson process, K-function under CSR; nearest-neighbour distances not started |
+| Diggle, *Statistical Analysis of Spatial and Spatio-Temporal Point Patterns* (3rd ed. 2013) | CSR, K-function, nearest-neighbour distances | Partial: CSR conditional on the count and as a Poisson process, K-function under CSR; mean and variance of the nearest-neighbour distance without edge effects |
 | Baddeley, Rubak, Turner, *Spatial Point Patterns* (2015) | windows, intensity, K, edge correction | Not Started (data types only) |
 | Chilès & Delfiner, *Geostatistics* (2nd ed. 2012) | variogram (conditional negative definiteness), kriging, change of support | Partial: CND, simple/ordinary kriging, nugget and exactness; change of support on finite blocks; continuous blocks not started |

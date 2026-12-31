@@ -1328,3 +1328,143 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.isPSDKernel_cauchy_norm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.isPSDKernel_cauchy_norm
+
+/-- info: 'SpatialStatistics.sum_sq_dist_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_sq_dist_eq
+
+/-- info: 'SpatialStatistics.meanCentre_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.meanCentre_le
+
+/-- info: 'SpatialStatistics.eq_meanCentre_of_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.eq_meanCentre_of_le
+
+/-- info: 'SpatialStatistics.exists_medianCentre' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_medianCentre
+
+/-- info: 'SpatialStatistics.travel_weiszfeld_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.travel_weiszfeld_le
+
+/-- info: 'SpatialStatistics.travel_weiszfeld_lt' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.travel_weiszfeld_lt
+
+/-- info: 'SpatialStatistics.weiszfeld_eq_self_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.weiszfeld_eq_self_iff
+
+/-- info: 'SpatialStatistics.weiszfeld_cancel' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.weiszfeld_cancel
+
+/-- info: 'SpatialStatistics.weights_matter' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.weights_matter
+
+/-- info: 'SpatialStatistics.spread_ellipseAngle' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spread_ellipseAngle
+
+/-- info: 'SpatialStatistics.spread_ellipseAngle_add' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spread_ellipseAngle_add
+
+/-- info: 'SpatialStatistics.cross_axis_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cross_axis_le
+
+/-- info: 'SpatialStatistics.spread_of_uncorrelated' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.spread_of_uncorrelated
+
+/-- info: 'SpatialStatistics.sum_cos_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_cos_sub_le
+
+/-- info: 'SpatialStatistics.sum_cos_sub_meanDirection' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_cos_sub_meanDirection
+
+/-- info: 'SpatialStatistics.sum_cos_sub_opposite' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.sum_cos_sub_opposite
+
+/-- info: 'SpatialStatistics.circularVariance_mem' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.circularVariance_mem
+
+/-- info: 'SpatialStatistics.circularVariance_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.circularVariance_eq_zero_iff
+
+/-- info: 'SpatialStatistics.resultant_add_const' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.resultant_add_const
+
+/-- info: 'SpatialStatistics.inertia_assign_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.inertia_assign_le
+
+/-- info: 'SpatialStatistics.inertia_recentre_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.inertia_recentre_le
+
+/-- info: 'SpatialStatistics.inertia_lloyd_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.inertia_lloyd_le
+
+/-- info: 'SpatialStatistics.exists_inertia_stable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.exists_inertia_stable
+
+/-- info: 'SpatialStatistics.kmeans_local' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.kmeans_local
+
+/-- info: 'SpatialStatistics.linked_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.linked_equivalence
+
+/-- info: 'SpatialStatistics.cluster_eq_of_linked' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cluster_eq_of_linked
+
+/-- info: 'SpatialStatistics.disjoint_core_of_not_linked' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.disjoint_core_of_not_linked
+
+/-- info: 'SpatialStatistics.cluster_closed' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cluster_closed
+
+/-- info: 'SpatialStatistics.cluster_subset_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.cluster_subset_of_closed
+
+/-- info: 'SpatialStatistics.border_in_two_clusters' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.border_in_two_clusters
+
+/-- info: 'SpatialStatistics.count_ball_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.count_ball_eq_zero
+
+/-- info: 'SpatialStatistics.mean_distance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.mean_distance
+
+/-- info: 'SpatialStatistics.mean_sq_distance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.mean_sq_distance
+
+/-- info: 'SpatialStatistics.variance_distance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.variance_distance
+
+/-- info: 'SpatialStatistics.clark_evans_constant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.clark_evans_constant

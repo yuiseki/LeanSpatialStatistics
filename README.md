@@ -54,6 +54,16 @@ it does and does not guarantee.
 - Point patterns: fixed-count CSR, the Poisson process on a window (independent
   Poisson counts, Campbell's formulas, `K(s) = πs²`), hard-core packing, covering and
   separation bounds.
+- Centres: the mean centre is the only minimiser of the weighted squared distances; a median centre
+  exists, a step of Weiszfeld's iteration never makes the sum of distances larger, and where it stands
+  still away from the points is a median centre.
+- Spread and direction: the angle of the standard deviational ellipse is the direction of largest
+  spread; the mean direction and the circular variance.
+- Clusters: Lloyd's iteration for k-means settles after finitely many rounds, possibly above the
+  smallest value; density-based clusters (DBSCAN) do not depend on the order of the points, except for
+  border points.
+- Distance to the nearest point under complete randomness: mean `1/(2√λ)` and variance
+  `(4 − π)/(4πλ)`, the constants of the nearest-neighbour index.
 - Constrained domain randomization: deterministic, compositional and almost
   sure validity preservation; nonconstant generator versus nondegenerate law
   versus support.

@@ -40,3 +40,8 @@
   (terrain interpolation on LeanComputationalGeometry's triangles, spherical
   kernels with LeanGeodesy, the integrated world generator) live in the joint
   library `joint/JointWorld` of LeanGeodesy, built by `scripts/joint_check.sh`.
+- **Centres and clusters.** That the iterates of Weiszfeld and of Lloyd converge is
+  not proved, only that the sums do not grow (and that Lloyd's sum settles).
+  Density-based clusters are described as sets; no program that finds them is verified.
+- **Distance to the nearest point.** Edge effects are not covered, and the distances of
+  different points depend on each other, so the usual standard error is an approximation.
