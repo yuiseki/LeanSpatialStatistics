@@ -11,6 +11,7 @@ import LeanSpatialStatistics.Kriging.Prediction
 import LeanSpatialStatistics.Interpolation.IDW
 import LeanSpatialStatistics.Interpolation.Nearest
 import LeanSpatialStatistics.Sampling.Identifiability
+import LeanSpatialStatistics.Sampling.MonteCarlo
 import LeanSpatialStatistics.Variogram.Empirical
 import LeanSpatialStatistics.Aggregation.MAUP
 import LeanSpatialStatistics.RandomField.Kernel

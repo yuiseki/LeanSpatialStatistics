@@ -1468,3 +1468,23 @@ theorem starts to depend on anything else (an unfinished proof shows up as
 /-- info: 'SpatialStatistics.clark_evans_constant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms SpatialStatistics.clark_evans_constant
+
+/-- info: 'SpatialStatistics.MonteCarlo.integral_hitShare' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.MonteCarlo.integral_hitShare
+
+/-- info: 'SpatialStatistics.MonteCarlo.variance_hitShare' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.MonteCarlo.variance_hitShare
+
+/-- info: 'SpatialStatistics.MonteCarlo.hitShare_tail' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.MonteCarlo.hitShare_tail
+
+/-- info: 'SpatialStatistics.MonteCarlo.measure_no_hit_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.MonteCarlo.measure_no_hit_le
+
+/-- info: 'SpatialStatistics.MonteCarlo.mul_cond_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms SpatialStatistics.MonteCarlo.mul_cond_eq
